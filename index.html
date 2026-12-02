@@ -225,6 +225,7 @@
     <a class="brand" href="#top">廠房大小陳<small>企業找廠顧問</small></a>
     <div class="nav-links">
       <a href="listings.html">找物件</a>
+      <a href="#guides">找廠知識</a>
       <a href="videos.html">影音專區</a>
       <a href="#owner">屋主委託</a>
       <a href="#why">為什麼找我們</a>
@@ -331,7 +332,7 @@
     <div class="areas">
       <div class="area">
         <h3>桃園</h3>
-        <div class="tags"><span class="tag">觀音</span><span class="tag">楊梅</span><span class="tag">平鎮</span><span class="tag">八德</span><span class="tag">大園</span></div>
+        <div class="tags"><a class="tag" href="article-guanyin.html">觀音 →</a><span class="tag">楊梅</span><span class="tag">平鎮</span><span class="tag">八德</span><span class="tag">大園</span></div>
       </div>
       <div class="area">
         <h3>新竹</h3>
@@ -369,6 +370,29 @@
     </div>
   </div>
 </section>
+
+<!-- 找廠知識：自己寫的文章 -->
+<section id="guides">
+  <div class="wrap">
+    <h2 class="section-title">找廠知識</h2>
+    <p class="section-lead">大小陳整理的在地找廠指南</p>
+    <a class="guide-card" href="article-guanyin.html">
+      <span class="guide-tag">區域指南</span>
+      <h3>觀音工業區找廠指南：租廠、買地前先看這篇</h3>
+      <p>可排放廢水、產業聚落完整、緊鄰台61到台北港與機場都近，適合行業、行情、看廠重點一次整理。</p>
+      <span class="guide-more">看文章 →</span>
+    </a>
+  </div>
+</section>
+<style>
+  .guide-card { display: block; max-width: 760px; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 22px; text-decoration: none; color: var(--text); border-left: 5px solid #C9A227; }
+  .guide-card:hover { box-shadow: 0 4px 16px rgba(30,58,95,.12); }
+  .guide-card h3 { color: var(--navy); font-size: 20px; margin: 8px 0; line-height: 1.5; }
+  .guide-card p { color: var(--muted); margin: 0 0 10px; }
+  .guide-tag { display: inline-block; background: var(--navy); color: #fff; font-size: 13px; padding: 2px 10px; border-radius: 99px; }
+  .guide-more { color: #8A6D0B; font-weight: 700; }
+  a.tag { text-decoration: none; }
+</style>
 
 <!-- 最新影片：data/videos.js 有影片才出現 -->
 <section id="videos" hidden>
