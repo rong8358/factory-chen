@@ -130,7 +130,9 @@ $before = $items.Count
 $list = @($items.Values | Where-Object { $exclude -notcontains $_.code -and $exclude -notcontains $_.id })
 if ($before -ne $list.Count) { Write-Host "排除名單擋掉 $($before - $list.Count) 件（禁廣）" }
 
-$updated = (Get-Date).ToString("yyyy-MM-dd HH:mm", [Globalization.CultureInfo]::InvariantCulture)
+# 一律用台灣時間（雲端主機是世界時間）
+$tw = [TimeZoneInfo]::FindSystemTimeZoneById($(if ($IsWindows) { "Taipei Standard Time" } else { "Asia/Taipei" }))
+$updated = [TimeZoneInfo]::ConvertTime([DateTimeOffset]::UtcNow, $tw).ToString("yyyy-MM-dd HH:mm", [Globalization.CultureInfo]::InvariantCulture)
 if ($list.Count -lt 5) { throw "只抓到 $($list.Count) 件，可能公司網站改版了，保留舊資料不覆蓋。" }
 
 $json = ConvertTo-Json -InputObject $list -Depth 6
