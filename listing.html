@@ -32,6 +32,8 @@
   .price b { color: var(--gold-dark); font-size: 44px; font-weight: 800; line-height: 1.1; }
   .price span { font-size: 20px; font-weight: 700; color: var(--gold-dark); }
   .price-note { font-size: 14px; color: var(--muted); }
+  .unit-price { font-size: 18px; font-weight: 700; color: var(--navy); margin: 2px 0; }
+  .unit-price small { font-size: 13px; font-weight: 400; color: var(--muted); }
 
   .specs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
   .spec { background: var(--bg); border-radius: var(--radius); padding: 10px 12px; }
@@ -92,6 +94,7 @@
 </div>
 
 <script src="data/listings.js"></script>
+<script src="assets/shortlist.js"></script>
 <script src="data/featured.js"></script>
 <script src="data/videos.js"></script>
 <script src="assets/video.js"></script>
@@ -115,6 +118,7 @@
   const isRent = it.deal === '租';
   const [pn, pu] = (it.priceText || '').split(' ');
   const photos = (it.photos && it.photos.length) ? it.photos : (it.thumb ? [it.thumb] : []);
+  const unit = window.FCUnit && FCUnit(it);
 
   // 「問這一間」：打開 LINE 官方帳號，訊息自動帶物件編號與名稱
   const msg = `您好，我想詢問這一間：\n${it.title}\n物件編號：${it.code || it.id}\n${location.href}`;
@@ -159,11 +163,14 @@
           <h1>${esc(it.title)}</h1>
           <div class="loc">${esc(it.city)}${esc(it.district)}</div>
           <div class="price">${it.priceText ? `${isRent ? '<span>月租 </span>' : ''}<b>${esc(pn)}</b><span> ${esc(pu || '')}</span>` : '<span>價格請洽詢</span>'}</div>
+          ${unit ? `<div class="unit-price">${unit.text}<small>（${unit.basis}換算）</small></div>` : ''}
           <div class="price-note">${isRent ? '委託方開價，非成交租金' : '賣方開價，非成交價、非市場行情'}</div>
           <div class="specs">${specs.map(([k, v, big]) => `<div class="spec"><small>${k}</small><strong class="${big ? 'big' : ''}">${v}</strong></div>`).join('')}</div>
           <div class="actions">
             <a class="btn btn-line" href="${esc(lineUrl)}" target="_blank" rel="noopener">${LINE_SVG}LINE 問這一間</a>
             <div class="ask-code">按下會自動帶入物件編號 ${esc(it.code || it.id)}</div>
+            <button type="button" class="sl-add" data-sl="${esc(it.id)}">♡ 加入看屋清單</button>
+            <div class="ask-code">想一次看好幾間？先加入清單，最後一起 LINE 給我們</div>
             <a class="btn btn-navy" href="tel:0928477808">打給小陳 0928-477-808</a>
             <a class="btn btn-navy" href="tel:0936952885">打給大陳 0936-952-885</a>
           </div>
@@ -176,6 +183,8 @@
       </aside>
     </div>
     <section class="similar" id="similar"></section>`;
+
+  if (window.FCShortlist) FCShortlist.refresh();
 
   // 換照片
   app.querySelectorAll('.thumbs button').forEach(b => b.addEventListener('click', () => {
