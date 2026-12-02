@@ -1,0 +1,72 @@
+/* 廠房大小陳：共用外觀（照 DESIGN.md） */
+:root {
+  --navy: #1E3A5F;
+  --gold: #C9A227;       /* 深藍底上用 */
+  --gold-dark: #8A6D0B;  /* 白底上用 */
+  --bg: #F7F8FA;
+  --text: #1A1A1A;
+  --muted: #55606E;
+  --line: #06C755;
+  --border: #E2E6EC;
+  --radius: 8px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body {
+  font-family: "Inter", "Noto Sans TC", sans-serif;
+  font-size: 17px; line-height: 1.75; color: var(--text); background: var(--bg);
+}
+h1, h2, h3 { font-weight: 700; line-height: 1.35; }
+a { color: inherit; }
+img { max-width: 100%; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+.gold { color: var(--gold-dark); }
+.muted { color: var(--muted); }
+
+/* 按鈕 */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 52px; padding: 12px 24px; border-radius: var(--radius); cursor: pointer;
+  font: inherit; font-size: 18px; font-weight: 700; text-decoration: none; border: 2px solid transparent;
+}
+.btn-line { background: var(--line); color: #fff; }
+.btn-line:hover { background: #05b04b; }
+.btn-navy { background: var(--navy); color: #fff; }
+.btn-navy:hover { background: #16304f; }
+.btn-outline { background: #fff; color: var(--navy); border-color: var(--navy); }
+.btn svg { width: 24px; height: 24px; flex-shrink: 0; }
+
+/* 上方選單 */
+nav {
+  position: sticky; top: 0; z-index: 50; background: #fff;
+  border-bottom: 1px solid var(--border);
+}
+nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 12px; }
+.brand { font-weight: 900; font-size: 20px; color: var(--navy); text-decoration: none; white-space: nowrap; }
+.brand small { font-weight: 500; font-size: 14px; color: var(--muted); margin-left: 6px; }
+.nav-links { display: none; gap: 24px; }
+.nav-links a { text-decoration: none; color: var(--text); font-size: 16px; }
+.nav-links a:hover, .nav-links a.active { color: var(--navy); font-weight: 700; }
+.nav-cta { min-height: 40px; padding: 6px 16px; font-size: 16px; }
+@media (min-width: 860px) { .nav-links { display: flex; } }
+
+/* 頁尾 */
+footer { background: #13283F; color: rgba(255,255,255,.8); font-size: 14px; padding: 32px 0 96px; line-height: 1.9; }
+footer strong { color: #fff; }
+
+/* 手機底部固定按鈕 */
+.sticky-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; background: #fff;
+  border-top: 1px solid var(--border); padding: 10px 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+}
+.sticky-bar .btn { min-height: 48px; font-size: 17px; padding: 8px; }
+@media (min-width: 860px) { .sticky-bar { display: none; } footer { padding-bottom: 32px; } }
+
+/* 標籤 */
+.badge { display: inline-block; font-size: 14px; font-weight: 700; padding: 2px 10px; border-radius: 4px; line-height: 1.6; }
+.badge-sell { background: var(--navy); color: #fff; }
+.badge-rent { background: #fff; color: var(--navy); border: 1px solid var(--navy); }
+.badge-type { background: var(--bg); color: var(--muted); border: 1px solid var(--border); font-weight: 500; }
+
+/* 小字聲明 */
+.disclaimer { font-size: 14px; color: var(--muted); line-height: 1.7; }

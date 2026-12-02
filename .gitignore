@@ -1,0 +1,7 @@
+# 不放上網的東西
+_原始照片/
+answers.json
+data/listings.json
+Thumbs.db
+desktop.ini
+.DS_Store

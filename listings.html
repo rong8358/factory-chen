@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>找物件｜廠房、工業地、土地租售｜廠房大小陳</title>
+<meta name="description" content="廠房大小陳在架物件：廠房、工業地、農地、建地、店面辦公，可依租或買、地區、類型、價格、坪數篩選。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+  .page-head { background: var(--navy); color: #fff; padding: 36px 0 28px; }
+  .page-head h1 { font-size: 30px; }
+  .page-head p { opacity: .9; }
+  .page-head .count { color: var(--gold); font-family: "Inter", sans-serif; font-weight: 800; font-size: 40px; line-height: 1; }
+
+  /* 租／買 大切換 */
+  .deal-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 20px; max-width: 520px; }
+  .deal-tabs button {
+    min-height: 52px; border-radius: var(--radius); border: 2px solid rgba(255,255,255,.6);
+    background: transparent; color: #fff; font: inherit; font-size: 18px; font-weight: 700; cursor: pointer;
+  }
+  .deal-tabs button.on { background: #fff; color: var(--navy); border-color: #fff; }
+
+  /* 篩選 */
+  .filters { background: #fff; border-bottom: 1px solid var(--border); padding: 16px 0; }
+  .filter-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .filter-grid label { display: flex; flex-direction: column; font-size: 14px; color: var(--muted); gap: 4px; }
+  .filter-grid select, .filter-grid input {
+    font: inherit; font-size: 16px; min-height: 46px; padding: 6px 10px; border: 1px solid var(--border);
+    border-radius: var(--radius); background: #fff; color: var(--text); width: 100%;
+  }
+  .filter-grid .wide { grid-column: 1 / -1; }
+  .range { display: flex; gap: 6px; align-items: center; }
+  .range span { color: var(--muted); }
+  .filter-actions { display: flex; gap: 10px; margin-top: 12px; align-items: center; flex-wrap: wrap; }
+  .filter-actions .btn { min-height: 44px; font-size: 16px; padding: 6px 16px; }
+  .more-filters { display: none; }
+  .more-filters.open { display: contents; }
+  @media (min-width: 860px) {
+    .filter-grid { grid-template-columns: 2fr repeat(4, 1fr); }
+    .more-filters { display: contents; }
+    #toggleMore { display: none; }
+  }
+
+  /* 結果 */
+  .results { padding: 24px 0 48px; }
+  .results-bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+  .results-bar strong { color: var(--navy); font-size: 20px; }
+  .grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+  @media (min-width: 640px) { .grid { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 960px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+
+  .card {
+    background: #fff; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden;
+    text-decoration: none; color: var(--text); display: flex; flex-direction: column;
+  }
+  .card:hover { border-color: var(--navy); }
+  .card-img { aspect-ratio: 4 / 3; background: #E9EDF2; position: relative; }
+  .card-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .card-img .badge { position: absolute; top: 10px; left: 10px; }
+  .card-body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+  .card-meta { font-size: 15px; color: var(--muted); display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .card h3 { font-size: 19px; color: var(--navy); }
+  .card-size { font-size: 16px; }
+  .card-size b { color: var(--gold-dark); font-family: "Inter", sans-serif; font-size: 18px; }
+  .card-price { margin-top: auto; padding-top: 6px; font-family: "Inter", "Noto Sans TC", sans-serif; }
+  .card-price b { color: var(--gold-dark); font-size: 28px; font-weight: 800; }
+  .card-price small { color: var(--muted); font-size: 14px; }
+
+  .empty { background: #fff; border: 1px dashed var(--border); border-radius: var(--radius); padding: 32px 20px; text-align: center; }
+  .empty h3 { color: var(--navy); margin-bottom: 8px; }
+  .load-more { display: flex; justify-content: center; margin-top: 24px; }
+
+  .ask-box { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 24px 20px; margin-top: 32px; text-align: center; }
+  .ask-box h2 { color: var(--navy); font-size: 22px; margin-bottom: 6px; }
+  .ask-box .btn { margin-top: 14px; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html">廠房大小陳<small>企業找廠顧問</small></a>
+    <div class="nav-links">
+      <a href="index.html">首頁</a>
+      <a href="listings.html" class="active">找物件</a>
+      <a href="videos.html">影音專區</a>
+      <a href="index.html#contact">聯絡我們</a>
+    </div>
+    <a class="btn btn-line nav-cta" href="https://line.me/R/ti/p/@911quiun" target="_blank" rel="noopener">加 LINE</a>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <h1>找物件</h1>
+    <p>目前在架 <span class="count" id="totalCount">–</span> 件，先選租或買，再依地區、類型找</p>
+    <div class="deal-tabs" id="dealTabs">
+      <button data-deal="" class="on">全部</button>
+      <button data-deal="售">我要買</button>
+      <button data-deal="租">我要租</button>
+    </div>
+  </div>
+</header>
+
+<section class="filters">
+  <div class="wrap">
+    <div class="filter-grid">
+      <label class="wide-m">關鍵字
+        <input id="fKeyword" type="search" placeholder="例如：天車、交流道、中壢工業區">
+      </label>
+      <label>類型
+        <select id="fType"><option value="">全部類型</option></select>
+      </label>
+      <label>縣市
+        <select id="fCity"><option value="">全部縣市</option></select>
+      </label>
+      <label>鄉鎮區
+        <select id="fDistrict"><option value="">全部區域</option></select>
+      </label>
+      <label>排序
+        <select id="fSort">
+          <option value="new">最新上架</option>
+          <option value="priceAsc">價格 低 → 高</option>
+          <option value="priceDesc">價格 高 → 低</option>
+          <option value="sizeDesc">坪數 大 → 小</option>
+        </select>
+      </label>
+      <div class="more-filters" id="moreFilters">
+        <label class="wide"><span id="priceLabel">價格（萬）</span>
+          <span class="range"><input id="fPriceMin" type="number" inputmode="numeric" min="0" placeholder="最低"><span>～</span><input id="fPriceMax" type="number" inputmode="numeric" min="0" placeholder="最高"></span>
+        </label>
+        <label class="wide">坪數（建坪或地坪，取大的）
+          <span class="range"><input id="fSizeMin" type="number" inputmode="numeric" min="0" placeholder="最小"><span>～</span><input id="fSizeMax" type="number" inputmode="numeric" min="0" placeholder="最大"></span>
+        </label>
+      </div>
+    </div>
+    <div class="filter-actions">
+      <button class="btn btn-outline" id="toggleMore" type="button">更多條件（價格、坪數）</button>
+      <button class="btn btn-outline" id="resetBtn" type="button">清除條件</button>
+    </div>
+  </div>
+</section>
+
+<main class="results">
+  <div class="wrap">
+    <div class="results-bar">
+      <div>符合條件 <strong id="matchCount">0</strong> 件</div>
+      <div class="disclaimer" id="updated"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="load-more"><button class="btn btn-navy" id="loadMore" type="button" hidden>看更多物件</button></div>
+
+    <div class="ask-box">
+      <h2>找不到剛好的？</h2>
+      <p class="muted">把區域、坪數、用途傳給我們，有新物件會先通知您。</p>
+      <a class="btn btn-line" href="https://line.me/R/oaMessage/@911quiun/?%E6%88%91%E6%83%B3%E6%89%BE%EF%BC%9A%E5%8D%80%E5%9F%9F%EF%BC%BF%EF%BC%BF%E3%80%81%E5%9D%AA%E6%95%B8%EF%BC%BF%EF%BC%BF%E3%80%81%E7%94%A8%E9%80%94%EF%BC%BF%EF%BC%BF" target="_blank" rel="noopener">用 LINE 告訴我們需求</a>
+    </div>
+
+    <p class="disclaimer" style="margin-top:24px">
+      物件資料來源：昱達工商地產股份有限公司。價格為委託方開價，非成交價、非市場行情；行情請以內政部實價登錄為準。
+      照片多為道路街景及建物示意，請以現場實際狀況為準。物件狀態以洽詢當下為準。
+    </p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>廠房大小陳｜企業找廠顧問</strong><br>
+    大陳 陳智偉 經理｜有巢氏房屋 桃園經國特區加盟店｜(99)登字第146418號<br>
+    小陳 陳昱榕 經理｜昱達工商地產股份有限公司｜(98)登字第130433號<br>
+    桃園市桃園區經國二路 89 號
+  </div>
+</footer>
+
+<div class="sticky-bar">
+  <a class="btn btn-line" href="https://line.me/R/ti/p/@911quiun" target="_blank" rel="noopener">加 LINE</a>
+  <a class="btn btn-navy" href="index.html#team">打電話</a>
+</div>
+
+<script src="data/listings.js"></script>
+<script>
+(function () {
+  const ALL = (window.LISTINGS || []).slice();
+  const PAGE = 24;
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const num = v => (v === '' || v == null) ? null : Number(v);
+  const sizeOf = it => Math.max(it.building || 0, it.land || 0);
+  const fmt = n => n == null ? '' : Number(n).toLocaleString('zh-TW', { maximumFractionDigits: 2 });
+
+  // 依物件編號排序當作「最新上架」（編號越大越新）
+  ALL.forEach((it, i) => { it._order = Number(it.id) || 0; });
+
+  let deal = '';
+  let shown = PAGE;
+
+  // 讀網址上的條件（方便分享連結）
+  const q = new URLSearchParams(location.search);
+  deal = q.get('deal') || '';
+  $('fKeyword').value = q.get('q') || '';
+  $('fSort').value = q.get('sort') || 'new';
+  ['PriceMin','PriceMax','SizeMin','SizeMax'].forEach(k => { $('f'+k).value = q.get(k.toLowerCase()) || ''; });
+
+  function uniq(arr) { return [...new Set(arr.filter(Boolean))].sort((a, b) => a.localeCompare(b, 'zh-Hant')); }
+  function counted(list, key) {
+    const m = new Map(); list.forEach(it => { const k = it[key]; if (k) m.set(k, (m.get(k) || 0) + 1); });
+    return [...m.entries()].sort((a, b) => b[1] - a[1]);
+  }
+  // 「廠房」＝工業廠房＋倉庫廠房，讓客戶不用自己分
+  const FACTORY = ['工業廠房', '倉庫廠房'];
+  const typeMatch = (it, type) => type === '廠房' ? FACTORY.includes(it.type) : it.type === type;
+  function withFactoryGroup(pairs, base) {
+    const n = base.filter(it => FACTORY.includes(it.type)).length;
+    return n ? [['廠房', n, '廠房（工業＋倉庫）'], ...pairs] : pairs;
+  }
+  function fillSelect(sel, pairs, allText, keep) {
+    sel.innerHTML = `<option value="">${allText}</option>` + pairs.map(([v, c, label]) => `<option value="${esc(v)}">${esc(label || v)}（${c}）</option>`).join('');
+    if (pairs.some(([v]) => v === keep)) sel.value = keep; else sel.value = '';
+  }
+
+  function baseByDeal() { return deal ? ALL.filter(it => it.deal === deal) : ALL; }
+
+  function refreshOptions(first) {
+    const base = baseByDeal();
+    const keepType = first ? (q.get('type') || '') : $('fType').value;
+    const keepCity = first ? (q.get('city') || '') : $('fCity').value;
+    const keepDist = first ? (q.get('district') || '') : $('fDistrict').value;
+    fillSelect($('fType'), withFactoryGroup(counted(base, 'type'), base), '全部類型', keepType);
+    fillSelect($('fCity'), counted(base, 'city'), '全部縣市', keepCity);
+    const inCity = $('fCity').value ? base.filter(it => it.city === $('fCity').value) : base;
+    fillSelect($('fDistrict'), counted(inCity, 'district'), $('fCity').value ? '全部區域' : '先選縣市', keepDist);
+    $('fDistrict').disabled = !$('fCity').value;
+    $('priceLabel').textContent = deal === '租' ? '月租（萬）' : deal === '售' ? '總價（萬）' : '價格（萬；買為總價、租為月租）';
+  }
+
+  function filtered() {
+    const kw = $('fKeyword').value.trim().toLowerCase();
+    const type = $('fType').value, city = $('fCity').value, dist = $('fDistrict').value;
+    const pMin = num($('fPriceMin').value), pMax = num($('fPriceMax').value);
+    const sMin = num($('fSizeMin').value), sMax = num($('fSizeMax').value);
+    let list = baseByDeal().filter(it => {
+      if (type && !typeMatch(it, type)) return false;
+      if (city && it.city !== city) return false;
+      if (dist && it.district !== dist) return false;
+      if (pMin != null && (it.priceWan == null || it.priceWan < pMin)) return false;
+      if (pMax != null && (it.priceWan == null || it.priceWan > pMax)) return false;
+      const s = sizeOf(it);
+      if (sMin != null && s < sMin) return false;
+      if (sMax != null && s > sMax) return false;
+      if (kw) {
+        const hay = [it.title, it.type, it.city, it.district, it.code, ...(it.features || [])].join(' ').toLowerCase();
+        if (!kw.split(/\s+/).every(w => hay.includes(w))) return false;
+      }
+      return true;
+    });
+    const sort = $('fSort').value;
+    const pv = it => it.priceWan == null ? Infinity : it.priceWan;
+    if (sort === 'priceAsc') list.sort((a, b) => pv(a) - pv(b));
+    else if (sort === 'priceDesc') list.sort((a, b) => (b.priceWan ?? -1) - (a.priceWan ?? -1));
+    else if (sort === 'sizeDesc') list.sort((a, b) => sizeOf(b) - sizeOf(a));
+    else list.sort((a, b) => b._order - a._order);
+    return list;
+  }
+
+  function card(it) {
+    const sizes = [];
+    if (it.building) sizes.push(`建 <b>${fmt(it.building)}</b> 坪`);
+    if (it.land) sizes.push(`地 <b>${fmt(it.land)}</b> 坪`);
+    const [pn, pu] = (it.priceText || '').split(' ');
+    const priceHtml = it.priceText
+      ? `${it.deal === '租' ? '月租 ' : ''}<b>${esc(pn)}</b> ${esc(pu || '')}`
+      : '<small>價格請洽詢</small>';
+    return `<a class="card" href="listing.html?id=${encodeURIComponent(it.id)}">
+      <div class="card-img">
+        ${it.thumb ? `<img src="${esc(it.thumb)}" alt="${esc(it.title)}" loading="lazy" referrerpolicy="no-referrer">` : ''}
+        <span class="badge ${it.deal === '租' ? 'badge-rent' : 'badge-sell'}">${it.deal === '租' ? '出租' : '出售'}</span>
+      </div>
+      <div class="card-body">
+        <div class="card-meta"><span class="badge badge-type">${esc(it.type)}</span>${esc(it.city)}${esc(it.district)}</div>
+        <h3>${esc(it.title)}</h3>
+        <div class="card-size">${sizes.join('　')}</div>
+        <div class="card-price">${priceHtml}</div>
+      </div>
+    </a>`;
+  }
+
+  function syncUrl() {
+    const p = new URLSearchParams();
+    if (deal) p.set('deal', deal);
+    const map = { q: 'fKeyword', type: 'fType', city: 'fCity', district: 'fDistrict', pricemin: 'fPriceMin', pricemax: 'fPriceMax', sizemin: 'fSizeMin', sizemax: 'fSizeMax' };
+    Object.entries(map).forEach(([k, id]) => { if ($(id).value) p.set(k, $(id).value); });
+    if ($('fSort').value !== 'new') p.set('sort', $('fSort').value);
+    history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
+  }
+
+  function render() {
+    const list = filtered();
+    $('matchCount').textContent = list.length;
+    if (!list.length) {
+      $('grid').innerHTML = `<div class="empty" style="grid-column:1/-1"><h3>目前沒有符合的物件</h3><p class="muted">試試放寬條件，或直接 LINE 告訴我們需求，我們幫您找。</p></div>`;
+    } else {
+      $('grid').innerHTML = list.slice(0, shown).map(card).join('');
+    }
+    $('loadMore').hidden = list.length <= shown;
+    $('loadMore').textContent = `看更多物件（還有 ${Math.max(0, list.length - shown)} 件）`;
+    document.querySelectorAll('#dealTabs button').forEach(b => b.classList.toggle('on', b.dataset.deal === deal));
+    syncUrl();
+  }
+
+  // 事件
+  document.querySelectorAll('#dealTabs button').forEach(b => b.addEventListener('click', () => {
+    deal = b.dataset.deal; shown = PAGE; refreshOptions(false); render();
+  }));
+  $('fCity').addEventListener('change', () => { $('fDistrict').value = ''; refreshOptions(false); shown = PAGE; render(); });
+  ['fType', 'fDistrict', 'fSort'].forEach(id => $(id).addEventListener('change', () => { shown = PAGE; render(); }));
+  ['fKeyword', 'fPriceMin', 'fPriceMax', 'fSizeMin', 'fSizeMax'].forEach(id => $(id).addEventListener('input', () => { shown = PAGE; render(); }));
+  $('loadMore').addEventListener('click', () => { shown += PAGE; render(); });
+  $('toggleMore').addEventListener('click', () => $('moreFilters').classList.toggle('open'));
+  $('resetBtn').addEventListener('click', () => {
+    deal = ''; ['fKeyword','fPriceMin','fPriceMax','fSizeMin','fSizeMax'].forEach(id => $(id).value = '');
+    $('fSort').value = 'new'; $('fType').value = ''; $('fCity').value = ''; $('fDistrict').value = '';
+    refreshOptions(false); shown = PAGE; render();
+  });
+
+  $('totalCount').textContent = ALL.length;
+  if (window.LISTINGS_UPDATED) $('updated').textContent = '物件資料更新：' + window.LISTINGS_UPDATED;
+  if (q.get('pricemin') || q.get('pricemax') || q.get('sizemin') || q.get('sizemax')) $('moreFilters').classList.add('open');
+  refreshOptions(true);
+  render();
+})();
+</script>
+<script src="assets/line-qr.js"></script>
+<script src="assets/social.js"></script>
+<script src="assets/ask.js"></script>
+</body>
+</html>

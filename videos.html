@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>影音專區｜廠房知識、物件開箱｜廠房大小陳</title>
+<meta name="description" content="廠房大小陳影音專區：工業區介紹、買廠避雷、電力與工廠登記等知識短影音，以及在架物件開箱影片。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+  .page-head { background: var(--navy); color: #fff; padding: 36px 0 28px; }
+  .page-head h1 { font-size: 30px; }
+  .page-head p { opacity: .9; }
+  .tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 20px; max-width: 520px; }
+  .tabs button {
+    min-height: 52px; border-radius: var(--radius); border: 2px solid rgba(255,255,255,.6);
+    background: transparent; color: #fff; font: inherit; font-size: 18px; font-weight: 700; cursor: pointer;
+  }
+  .tabs button.on { background: #fff; color: var(--navy); border-color: #fff; }
+  main { padding: 28px 0 56px; }
+  .empty { background: #fff; border: 1px dashed var(--border); border-radius: var(--radius); padding: 32px 20px; text-align: center; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html">廠房大小陳<small>企業找廠顧問</small></a>
+    <div class="nav-links">
+      <a href="index.html">首頁</a>
+      <a href="listings.html">找物件</a>
+      <a href="videos.html" class="active">影音專區</a>
+      <a href="index.html#contact">聯絡我們</a>
+    </div>
+    <a class="btn btn-line nav-cta" href="https://line.me/R/ti/p/@911quiun" target="_blank" rel="noopener">加 LINE</a>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <h1>影音專區</h1>
+    <p>找廠的知識，和我們親自帶您看的物件開箱</p>
+    <div class="tabs" id="tabs">
+      <button data-k="" class="on">全部</button>
+      <button data-k="知識">知識</button>
+      <button data-k="開箱">物件開箱</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="vid-grid" id="grid"></div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>廠房大小陳｜企業找廠顧問</strong><br>
+    大陳 陳智偉 經理｜有巢氏房屋 桃園經國特區加盟店｜(99)登字第146418號<br>
+    小陳 陳昱榕 經理｜昱達工商地產股份有限公司｜(98)登字第130433號<br>
+    桃園市桃園區經國二路 89 號
+  </div>
+</footer>
+
+<div class="sticky-bar">
+  <a class="btn btn-line" href="https://line.me/R/ti/p/@911quiun" target="_blank" rel="noopener">加 LINE</a>
+  <a class="btn btn-navy" href="index.html#team">打電話</a>
+</div>
+
+<script src="data/videos.js"></script>
+<script src="assets/video.js"></script>
+<script>
+(function () {
+  const V = window.FCVideo;
+  let k = new URLSearchParams(location.search).get('k') || '';
+  V.withListings(listings => {
+    const all = (window.VIDEOS || []).filter(v => V.visible(v, listings));
+    function render() {
+      const list = k ? all.filter(v => v.kind === k) : all;
+      document.getElementById('grid').innerHTML = list.length
+        ? list.map(v => V.card(v, listings)).join('')
+        : '<div class="empty" style="grid-column:1/-1">影片整理中，敬請期待</div>';
+      document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.k === k));
+    }
+    document.querySelectorAll('#tabs button').forEach(b => b.addEventListener('click', () => {
+      k = b.dataset.k; history.replaceState(null, '', k ? '?k=' + encodeURIComponent(k) : location.pathname); render();
+    }));
+    render();
+  });
+})();
+</script>
+<script src="assets/line-qr.js"></script>
+<script src="assets/social.js"></script>
+<script src="assets/ask.js"></script>
+</body>
+</html>

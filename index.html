@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>廠房大小陳｜桃竹苗廠房、工業地、農地</title>
+<meta name="description" content="廠房大小陳：小陳入行 16 年，專做桃園、新竹、苗栗廠房、工業地、農地買賣租賃，先確認您的行業能進駐、能辦工廠登記。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #1E3A5F;
+    --gold: #C9A227;       /* 深藍底上用 */
+    --gold-dark: #8A6D0B;  /* 白底上用 */
+    --bg: #F7F8FA;
+    --text: #1A1A1A;
+    --muted: #55606E;
+    --line: #06C755;
+    --border: #E2E6EC;
+    --radius: 8px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+  body {
+    font-family: "Inter", "Noto Sans TC", sans-serif;
+    font-size: 17px; line-height: 1.75; color: var(--text); background: var(--bg);
+  }
+  h1, h2, h3 { font-family: "Inter", "Noto Sans TC", sans-serif; font-weight: 700; line-height: 1.35; }
+  a { color: inherit; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 64px 0; }
+  .section-white { background: #fff; }
+  .section-title { font-size: 28px; color: var(--navy); margin-bottom: 8px; }
+  .section-lead { color: var(--muted); margin-bottom: 32px; }
+  .gold { color: var(--gold-dark); }
+
+  /* 按鈕 */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    min-height: 52px; padding: 12px 24px; border-radius: var(--radius);
+    font-size: 18px; font-weight: 700; text-decoration: none; border: 2px solid transparent;
+  }
+  .btn-line { background: var(--line); color: #fff; }
+  .btn-line:hover { background: #05b04b; }
+  .btn-navy { background: var(--navy); color: #fff; }
+  .btn-navy:hover { background: #16304f; }
+  .btn-outline { background: #fff; color: var(--navy); border-color: var(--navy); }
+  .btn svg { width: 24px; height: 24px; flex-shrink: 0; }
+
+  /* Nav */
+  nav {
+    position: sticky; top: 0; z-index: 50; background: #fff;
+    border-bottom: 1px solid var(--border); transition: box-shadow .2s;
+  }
+  nav.scrolled { box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { font-weight: 900; font-size: 20px; color: var(--navy); text-decoration: none; }
+  .brand small { font-weight: 500; font-size: 14px; color: var(--muted); margin-left: 6px; }
+  .nav-links { display: none; gap: 24px; }
+  .nav-links a { text-decoration: none; color: var(--text); font-size: 16px; }
+  .nav-links a:hover { color: var(--navy); }
+  .nav-cta { min-height: 40px; padding: 6px 16px; font-size: 16px; }
+  @media (min-width: 860px) { .nav-links { display: flex; } }
+
+  /* Hero */
+  .hero { background: var(--navy); color: #fff; padding: 56px 0 0; }
+  .hero-eyebrow { color: var(--gold); font-weight: 700; font-size: 17px; letter-spacing: .05em; margin-bottom: 16px; }
+  .hero h1 { font-size: 32px; margin-bottom: 16px; }
+  .hero-sub { font-size: 19px; opacity: .92; margin-bottom: 28px; }
+  .hero-ctas { display: flex; flex-direction: column; gap: 12px; margin-bottom: 40px; }
+  .hero-ctas .btn-outline { background: transparent; color: #fff; border-color: rgba(255,255,255,.7); }
+  @media (min-width: 640px) {
+    .hero h1 { font-size: 40px; }
+    .hero-ctas { flex-direction: row; }
+  }
+
+  /* 團隊 */
+  .team { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .member { background: #fff; color: var(--text); border-radius: var(--radius) var(--radius) 0 0; overflow: hidden; display: flex; flex-direction: column; }
+  .member img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center top; display: block; background: #eee; }
+  .member-body { padding: 14px 12px 16px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+  .member-nick { color: var(--gold-dark); font-weight: 900; font-size: 20px; }
+  .member-name { font-weight: 700; font-size: 18px; color: var(--navy); }
+  .member-name span { font-weight: 400; font-size: 15px; color: var(--muted); }
+  .member-co { font-size: 14px; color: var(--muted); line-height: 1.5; }
+  .member .btn { margin-top: auto; min-height: 48px; font-size: 16px; padding: 8px 10px; font-family: "Inter", sans-serif; }
+  .member-wrap { padding-top: 12px; }
+  @media (min-width: 640px) {
+    .team { gap: 24px; max-width: 760px; }
+    .member-body { padding: 20px; }
+    .member .btn { font-size: 18px; }
+  }
+
+  /* 困擾 */
+  .pains { display: grid; gap: 12px; }
+  .pain {
+    background: #fff; border: 1px solid var(--border); border-left: 4px solid var(--navy);
+    border-radius: var(--radius); padding: 18px 20px; font-size: 18px;
+  }
+  .pain-note { margin-top: 24px; font-size: 19px; font-weight: 700; color: var(--navy); }
+
+  /* 服務 */
+  .services { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  .service {
+    border: 1px solid var(--border); border-radius: var(--radius); padding: 20px;
+    background: var(--bg); display: flex; align-items: center; gap: 14px;
+  }
+  .service-num { font-family: "Inter", sans-serif; font-weight: 800; font-size: 22px; color: var(--gold-dark); min-width: 32px; }
+  .service h3 { font-size: 19px; color: var(--navy); }
+  a.service { text-decoration: none; color: inherit; }
+  a.service:hover { border-color: var(--navy); background: #fff; }
+  .service-go { margin-left: auto; font-size: 15px; font-weight: 700; color: var(--gold-dark); white-space: nowrap; }
+  @media (min-width: 640px) { .services { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 960px) { .services { grid-template-columns: repeat(3, 1fr); } }
+
+  /* 區域 */
+  .areas { display: grid; gap: 16px; }
+  .area { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
+  .area h3 { font-size: 22px; color: var(--navy); margin-bottom: 10px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag { border: 1px solid var(--border); background: var(--bg); border-radius: 999px; padding: 4px 14px; font-size: 16px; }
+  @media (min-width: 760px) { .areas { grid-template-columns: repeat(3, 1fr); } }
+
+  /* 為什麼找我們 */
+  .why-section { background: var(--navy); color: #fff; }
+  .why-section .section-title { color: #fff; }
+  .why-section .section-lead { color: rgba(255,255,255,.8); }
+  .why { display: grid; gap: 16px; }
+  .why-item { border: 1px solid rgba(255,255,255,.2); border-radius: var(--radius); padding: 24px; }
+  .why-big { font-family: "Inter", sans-serif; font-weight: 800; font-size: 56px; line-height: 1; color: var(--gold); }
+  .why-big small { font-size: 22px; font-family: "Noto Sans TC", sans-serif; margin-left: 4px; }
+  .why-item h3 { font-size: 21px; margin: 10px 0 6px; }
+  .why-item p { opacity: .88; }
+  @media (min-width: 760px) { .why { grid-template-columns: repeat(3, 1fr); } }
+
+  /* FAQ */
+  .faq { display: grid; gap: 12px; }
+  details { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); }
+  summary {
+    list-style: none; cursor: pointer; padding: 18px 48px 18px 20px; font-weight: 700; font-size: 18px;
+    color: var(--navy); position: relative;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; position: absolute; right: 20px; top: 50%; transform: translateY(-50%); font-size: 26px; color: var(--gold-dark); font-weight: 400; }
+  details[open] summary::after { content: "−"; }
+  details p { padding: 0 20px 20px; color: #333; }
+
+  /* 聯絡 */
+  .contact-box { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 28px 20px; text-align: center; }
+  .contact-box h2 { font-size: 26px; color: var(--navy); margin-bottom: 8px; }
+  .contact-actions { display: flex; flex-direction: column; gap: 12px; margin: 24px auto; max-width: 420px; }
+  .contact-info { color: var(--muted); font-size: 16px; }
+  .contact-info strong { color: var(--text); }
+
+  footer { background: #13283F; color: rgba(255,255,255,.8); font-size: 14px; padding: 32px 0 96px; line-height: 1.9; }
+  footer strong { color: #fff; }
+
+  /* 手機底部固定按鈕 */
+  .sticky-bar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; background: #fff;
+    border-top: 1px solid var(--border); padding: 10px 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+  }
+  .sticky-bar .btn { min-height: 48px; font-size: 17px; padding: 8px; }
+  @media (min-width: 860px) { .sticky-bar { display: none; } footer { padding-bottom: 32px; } }
+
+  /* 首頁兩條路 */
+  .hero-paths { display: grid; gap: 12px; margin-bottom: 14px; }
+  .path {
+    display: flex; flex-direction: column; gap: 2px; text-decoration: none;
+    background: #fff; color: var(--navy); border-radius: var(--radius); padding: 18px 20px; border: 2px solid #fff;
+  }
+  .path:nth-child(2) { background: transparent; color: #fff; border-color: rgba(255,255,255,.7); }
+  .path:hover { border-color: var(--gold); }
+  .path-tag { font-size: 14px; font-weight: 700; color: var(--gold-dark); }
+  .path:nth-child(2) .path-tag { color: var(--gold); }
+  .path strong { font-size: 22px; line-height: 1.4; }
+  .path-sub { font-size: 15px; opacity: .85; }
+  .hero-line { font-size: 15px; opacity: .9; margin-bottom: 32px; }
+  .hero-line a { color: var(--gold); font-weight: 700; }
+  @media (min-width: 640px) { .hero-paths { grid-template-columns: 1fr 1fr; max-width: 760px; } }
+
+  /* 精選 */
+  .feat-grid { display: grid; gap: 16px; }
+  @media (min-width: 760px) { .feat-grid { grid-template-columns: repeat(3, 1fr); } }
+  .feat-empty {
+    border: 2px dashed var(--border); border-radius: var(--radius); min-height: 160px;
+    display: flex; align-items: center; justify-content: center; color: var(--muted);
+  }
+  .feat { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; text-decoration: none; color: var(--text); display: flex; flex-direction: column; }
+  .feat:hover { border-color: var(--navy); }
+  .feat img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; background: #E9EDF2; }
+  .feat-body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+  .feat-body small { color: var(--muted); font-size: 15px; }
+  .feat-body h3 { font-size: 19px; color: var(--navy); }
+  .feat-obs { font-size: 15px; background: var(--bg); border-left: 3px solid var(--gold-dark); padding: 6px 10px; }
+  .feat-price { margin-top: auto; color: var(--gold-dark); font-family: "Inter", sans-serif; font-weight: 800; font-size: 24px; }
+  .feat-more { text-align: center; margin-top: 24px; }
+
+  /* 屋主委託表單 */
+  .owner-form { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; display: grid; gap: 18px; max-width: 720px; }
+  .owner-form fieldset { border: 0; }
+  .owner-form legend, .field { font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chips input { position: absolute; opacity: 0; pointer-events: none; }
+  .chips span {
+    display: inline-flex; align-items: center; min-height: 46px; padding: 6px 18px; border-radius: 999px;
+    border: 1px solid var(--border); background: #fff; cursor: pointer; font-weight: 500; color: var(--text);
+  }
+  .chips input:checked + span { background: var(--navy); color: #fff; border-color: var(--navy); }
+  .chips input:focus-visible + span { outline: 2px solid var(--gold-dark); outline-offset: 2px; }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .field input, .field textarea {
+    font: inherit; font-weight: 400; font-size: 17px; color: var(--text); padding: 10px 12px;
+    border: 1px solid var(--border); border-radius: var(--radius); background: #fff; min-height: 48px;
+  }
+  .owner-form .btn { width: 100%; }
+  .form-note { font-size: 14px; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">廠房大小陳<small>企業找廠顧問</small></a>
+    <div class="nav-links">
+      <a href="listings.html">找物件</a>
+      <a href="videos.html">影音專區</a>
+      <a href="#owner">屋主委託</a>
+      <a href="#why">為什麼找我們</a>
+      <a href="#faq">常見問題</a>
+      <a href="#contact">聯絡我們</a>
+    </div>
+    <a class="btn btn-line nav-cta" href="https://line.me/R/ti/p/@911quiun" target="_blank" rel="noopener">加 LINE</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="hero-eyebrow">桃竹苗廠房、工業地租售｜廠房大小陳</p>
+    <h1>您專心經營工廠，<br>找廠房、找土地的事，<br>交給我們</h1>
+    <p class="hero-sub">找廠，先看用途、電力和貨車動線；<br>屋主要賣要租，我們陪您看行情、評估怎麼出手。</p>
+    <div class="hero-paths">
+      <a class="path" href="listings.html">
+        <span class="path-tag">企業老闆</span>
+        <strong>我要找廠房／工業地</strong>
+        <span class="path-sub">依租或買、地區、坪數找物件 →</span>
+      </a>
+      <a class="path" href="#owner">
+        <span class="path-tag">屋主</span>
+        <strong>我有物件要賣、要出租</strong>
+        <span class="path-sub">留個簡單資料，我們先幫您評估 →</span>
+      </a>
+    </div>
+    <p class="hero-line">不想填資料？<a href="https://line.me/R/ti/p/@911quiun" target="_blank" rel="noopener">直接加 LINE 聊聊</a>，或<a href="#team">打電話給我們</a></p>
+
+    <div class="member-wrap" id="team">
+      <div class="team">
+        <div class="member">
+          <img src="da-chen.jpg" alt="大陳 陳智偉">
+          <div class="member-body">
+            <div class="member-nick">大陳</div>
+            <div class="member-name">陳智偉 <span>經理</span></div>
+            <div class="member-co">有巢氏房屋<br>桃園經國特區加盟店</div>
+            <a class="btn btn-navy" href="tel:0936952885">📞 0936-952-885</a>
+          </div>
+        </div>
+        <div class="member">
+          <img src="xiao-chen.jpg" alt="小陳 陳昱榕">
+          <div class="member-body">
+            <div class="member-nick">小陳</div>
+            <div class="member-name">陳昱榕 <span>經理</span></div>
+            <div class="member-co">昱達工商地產<br>股份有限公司</div>
+            <a class="btn btn-navy" href="tel:0928477808">📞 0928-477-808</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- 大小陳精選：內容在 data/featured.js；沒填物件時整區藏起來，填了才出現 -->
+<section class="section-white" id="featured" hidden>
+  <div class="wrap">
+    <h2 class="section-title">大小陳精選</h2>
+    <p class="section-lead">我們親自看過的物件，附上現場才知道的事</p>
+    <div class="feat-grid" id="featGrid">
+      <div class="feat-empty">精選物件準備中</div>
+      <div class="feat-empty">精選物件準備中</div>
+      <div class="feat-empty">精選物件準備中</div>
+    </div>
+    <div class="feat-more"><a class="btn btn-navy" href="listings.html">看全部物件</a></div>
+  </div>
+</section>
+
+<!-- 困擾 -->
+<section id="pains">
+  <div class="wrap">
+    <h2 class="section-title">找廠房、找土地，您是不是也遇過這些事？</h2>
+    <p class="section-lead">很多老闆來找我們之前，都卡在這裡</p>
+    <div class="pains">
+      <div class="pain">找了很久，合適的廠房、土地就是找不到</div>
+      <div class="pain">不知道這塊地能不能蓋工廠、合不合法（用地分區、建蔽率看不懂）</div>
+      <div class="pain">價格不透明，怕買貴或租貴</div>
+    </div>
+    <p class="pain-note">這些事，交給廠房大小陳幫您處理。</p>
+  </div>
+</section>
+
+<!-- 服務 -->
+<section class="section-white" id="services">
+  <div class="wrap">
+    <h2 class="section-title">我們能幫您做什麼</h2>
+    <p class="section-lead">買、賣、租、法規，一次幫您處理好</p>
+    <div class="services">
+      <a class="service" href="listings.html?deal=售&amp;type=廠房"><span class="service-num">01</span><h3>廠房買賣</h3><span class="service-go">看物件 →</span></a>
+      <a class="service" href="listings.html?deal=租&amp;type=廠房"><span class="service-num">02</span><h3>廠房租賃</h3><span class="service-go">看物件 →</span></a>
+      <a class="service" href="listings.html?deal=售&amp;type=工業用地"><span class="service-num">03</span><h3>工業地買賣</h3><span class="service-go">看物件 →</span></a>
+      <a class="service" href="listings.html?deal=售&amp;type=農業用地"><span class="service-num">04</span><h3>農地買賣</h3><span class="service-go">看物件 →</span></a>
+      <a class="service" href="https://line.me/R/oaMessage/@911quiun/?%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%9C%9F%E5%9C%B0%E6%B3%95%E8%A6%8F%EF%BC%9A" target="_blank" rel="noopener"><span class="service-num">05</span><h3>土地法規諮詢</h3><span class="service-go">LINE 問我們 →</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 區域 -->
+<section id="areas">
+  <div class="wrap">
+    <h2 class="section-title">主要服務區域</h2>
+    <p class="section-lead">桃園、新竹、苗栗，在地跑透透</p>
+    <div class="areas">
+      <div class="area">
+        <h3>桃園</h3>
+        <div class="tags"><span class="tag">觀音</span><span class="tag">楊梅</span><span class="tag">平鎮</span><span class="tag">八德</span><span class="tag">大園</span></div>
+      </div>
+      <div class="area">
+        <h3>新竹</h3>
+        <div class="tags"><span class="tag">湖口</span><span class="tag">新豐</span></div>
+      </div>
+      <div class="area">
+        <h3>苗栗</h3>
+        <div class="tags"><span class="tag">竹南</span><span class="tag">頭份</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 為什麼找我們 -->
+<section class="why-section" id="why">
+  <div class="wrap">
+    <h2 class="section-title">為什麼找廠房大小陳</h2>
+    <p class="section-lead">不只幫您找物件，更幫您把關</p>
+    <div class="why">
+      <div class="why-item">
+        <div class="why-big">16<small>年</small></div>
+        <h3>專做工商不動產</h3>
+        <p>小陳入行 16 年。廠房、工業地、農地，老闆的需求我們最懂。</p>
+      </div>
+      <div class="why-item">
+        <div class="why-big">先查<small>再看</small></div>
+        <h3>先確認您的行業能進駐</h3>
+        <p>能用的地，不一定能辦您的工廠登記。我們先幫您查清楚。</p>
+      </div>
+      <div class="why-item">
+        <div class="why-big">桃竹苗</div>
+        <h3>在地跑透透</h3>
+        <p>在地經營，一通電話就安排看廠。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 最新影片：data/videos.js 有影片才出現 -->
+<section id="videos" hidden>
+  <div class="wrap">
+    <h2 class="section-title">最新影片</h2>
+    <p class="section-lead">找廠的知識，和我們親自帶您看的物件開箱</p>
+    <div class="vid-grid" id="vidGrid"></div>
+    <div class="feat-more"><a class="btn btn-navy" href="videos.html">看全部影片</a></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section-white" id="faq">
+  <div class="wrap">
+    <h2 class="section-title">常見問題</h2>
+    <p class="section-lead">點問題就能看到回答</p>
+    <div class="faq">
+      <details>
+        <summary>我看中的地，能不能蓋工廠？</summary>
+        <p>要看土地使用分區和您的行業類別。把地號或位置傳給我們，先幫您查清楚，再決定要不要看。</p>
+      </details>
+      <details>
+        <summary>買廠房和租廠房，哪個比較好？</summary>
+        <p>要看您的資金、要用多久、會不會擴廠。我們會把兩種的花費列給您比較，您再決定。</p>
+      </details>
+      <details>
+        <summary>找您看廠房要收費嗎？</summary>
+        <p>諮詢、看廠都不收費。成交後才收服務費，金額會在簽約前先跟您說明清楚。</p>
+      </details>
+      <details>
+        <summary>我的廠房想賣或出租，可以找您嗎？</summary>
+        <p>可以，我們會先幫您評估行情，再擬定銷售方式，有符合的買方、租客會優先介紹。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- 屋主委託：送出後打開 LINE，訊息自動帶入填好的內容（網站本身不存任何資料） -->
+<section class="section-white" id="owner">
+  <div class="wrap">
+    <h2 class="section-title">屋主委託：您的廠房、土地想賣或出租？</h2>
+    <p class="section-lead">先留 4 個簡單資料，我們幫您看行情、評估怎麼出手。其他資料之後再補就好。</p>
+    <form class="owner-form" id="ownerForm">
+      <fieldset>
+        <legend>1. 您想要</legend>
+        <div class="chips">
+          <label><input type="radio" name="want" value="出售" required><span>出售</span></label>
+          <label><input type="radio" name="want" value="出租"><span>出租</span></label>
+          <label><input type="radio" name="want" value="還在評估，想先了解行情"><span>還在評估</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>2. 物件類型</legend>
+        <div class="chips">
+          <label><input type="radio" name="type" value="廠房" required><span>廠房</span></label>
+          <label><input type="radio" name="type" value="工業地"><span>工業地</span></label>
+          <label><input type="radio" name="type" value="農地"><span>農地</span></label>
+          <label><input type="radio" name="type" value="建地"><span>建地</span></label>
+          <label><input type="radio" name="type" value="廠辦／辦公室"><span>廠辦／辦公室</span></label>
+          <label><input type="radio" name="type" value="其他"><span>其他</span></label>
+        </div>
+      </fieldset>
+      <label class="field">3. 大概位置
+        <input name="where" required placeholder="例如：楊梅幼獅工業區附近（不用寫門牌）">
+      </label>
+      <label class="field">4. 怎麼稱呼您
+        <input name="name" required placeholder="例如：王先生、陳小姐">
+      </label>
+      <label class="field">補充（選填）
+        <textarea name="note" rows="3" placeholder="例如：土地約 500 坪、建物約 300 坪，希望明年初前賣掉"></textarea>
+      </label>
+      <button class="btn btn-line" type="submit">送出，用 LINE 傳給我們</button>
+      <p class="form-note">按下後會打開 LINE，把上面的內容帶進對話框，您確認後按傳送就好。網站不會留存您的資料。</p>
+    </form>
+  </div>
+</section>
+
+<!-- 聯絡 -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-box">
+      <h2>找廠房、找土地，先聊聊不用錢</h2>
+      <p class="contact-info">把您的需求（區域、坪數、用途）傳給我們，我們幫您先篩選</p>
+      <div class="contact-actions">
+        <a class="btn btn-line" href="https://line.me/R/ti/p/@911quiun" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 3C6.48 3 2 6.6 2 11.03c0 3.97 3.55 7.3 8.35 7.93.33.07.77.22.88.5.1.25.07.64.03.9l-.14.85c-.04.25-.2.98.86.53 1.06-.45 5.73-3.37 7.82-5.78C21.25 14.4 22 12.8 22 11.03 22 6.6 17.52 3 12 3z"/><path fill="#06C755" d="M7 9.2h1v3.6h2v.9H7zm4 0h1v4.5h-1zm2 0h.9l2 2.8V9.2h1v4.5h-.9l-2-2.8v2.8h-1zm5.3 0h3v.9h-2v.9h2v.9h-2v.9h2v.9h-3z"/></svg>
+          加 LINE 聊聊
+        </a>
+        <a class="btn btn-navy" href="tel:0936952885">打給大陳 0936-952-885</a>
+        <a class="btn btn-navy" href="tel:0928477808">打給小陳 0928-477-808</a>
+        <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=桃園市桃園區經國二路89號" target="_blank" rel="noopener">用 Google 地圖導航到店</a>
+      </div>
+      <p class="contact-info"><strong>店址：</strong>桃園市桃園區經國二路 89 號</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <strong>廠房大小陳｜企業找廠顧問</strong><br>
+    大陳 陳智偉 經理｜有巢氏房屋 桃園經國特區加盟店｜(99)登字第146418號<br>
+    小陳 陳昱榕 經理｜昱達工商地產股份有限公司｜(98)登字第130433號<br>
+    桃園市桃園區經國二路 89 號
+  </div>
+</footer>
+
+<!-- 手機底部固定按鈕 -->
+<div class="sticky-bar">
+  <a class="btn btn-line" href="https://line.me/R/ti/p/@911quiun" target="_blank" rel="noopener">加 LINE</a>
+  <a class="btn btn-navy" href="#team">打電話</a>
+</div>
+
+<script src="data/featured.js"></script>
+<script>
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 8));
+
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+  // 屋主委託：組成一段文字，打開 LINE 官方帳號並帶入
+  document.getElementById('ownerForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    const lines = [
+      '您好，我是' + f.get('name') + '，我有物件想委託：',
+      '・想要：' + f.get('want'),
+      '・類型：' + f.get('type'),
+      '・大概位置：' + f.get('where'),
+    ];
+    if (f.get('note').trim()) lines.push('・補充：' + f.get('note').trim());
+    window.open('https://line.me/R/oaMessage/@911quiun/?' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
+  });
+
+  // 大小陳精選：featured.js 有填物件，才去載入物件資料並顯示
+  const featIds = Object.keys(window.FEATURED || {});
+  if (featIds.length) {
+    const s = document.createElement('script');
+    s.src = 'data/listings.js';
+    s.onload = () => {
+      const all = window.LISTINGS || [];
+      const picks = featIds.map(id => all.find(x => x.id === id)).filter(Boolean); // 已下架的自動略過
+      if (!picks.length) return;
+      document.getElementById('featured').hidden = false;
+      document.getElementById('featGrid').innerHTML = picks.map(it => {
+        const obs = (window.FEATURED[it.id].observe || '').split('\n')[0];
+        const size = [it.building ? `建 ${it.building} 坪` : '', it.land ? `地 ${it.land} 坪` : ''].filter(Boolean).join('　');
+        return `<a class="feat" href="listing.html?id=${encodeURIComponent(it.id)}">
+          <img src="${esc(it.thumb)}" alt="${esc(it.title)}" loading="lazy" referrerpolicy="no-referrer">
+          <div class="feat-body">
+            <small>${it.deal === '租' ? '出租' : '出售'}・${esc(it.city)}${esc(it.district)}・${esc(size)}</small>
+            <h3>${esc(it.title)}</h3>
+            ${obs ? `<div class="feat-obs">${esc(obs)}</div>` : ''}
+            <div class="feat-price">${it.deal === '租' ? '月租 ' : ''}${esc(it.priceText)}</div>
+          </div></a>`;
+      }).join('');
+    };
+    document.body.appendChild(s);
+  }
+</script>
+<script src="data/videos.js"></script>
+<script src="assets/video.js"></script>
+<script>
+  // 首頁最新 3 支影片（開箱影片的物件要還在架上）
+  if ((window.VIDEOS || []).length) {
+    FCVideo.withListings(listings => {
+      const list = window.VIDEOS.filter(v => FCVideo.visible(v, listings)).slice(0, 3);
+      if (!list.length) return;
+      document.getElementById('videos').hidden = false;
+      document.getElementById('vidGrid').innerHTML = list.map(v => FCVideo.card(v, listings)).join('');
+    });
+  }
+</script>
+<script src="assets/line-qr.js"></script>
+<script src="assets/social.js"></script>
+<script src="assets/ask.js"></script>
+</body>
+</html>
