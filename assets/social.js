@@ -4,7 +4,7 @@
     ['LINE 官方帳號', 'https://line.me/R/ti/p/@911quiun'],
     ['FB 粉專', 'https://www.facebook.com/0928477808abc/'],
     ['YouTube', 'https://www.youtube.com/channel/UCxhcGQYJt4PGvO-ALlwENFA'],
-    ['Instagram', 'https://www.instagram.com/m928477808/'],
+    ['Instagram', 'https://www.instagram.com/rong_83588/'],
     ['抖音', 'https://www.tiktok.com/@rong.5168'],
     ['Threads', 'https://www.threads.com/@rong_83588'],
   ];
