@@ -5,7 +5,7 @@
     ['FB 粉專', 'https://www.facebook.com/0928477808abc/'],
     ['YouTube', 'https://www.youtube.com/channel/UCxhcGQYJt4PGvO-ALlwENFA'],
     ['Instagram', 'https://www.instagram.com/rong_83588/'],
-    ['抖音', 'https://www.tiktok.com/@rong.5168'],
+    ['抖音', 'https://www.tiktok.com/@rong_8689'],
     ['Threads', 'https://www.threads.com/@rong_83588'],
   ];
   const css = `
