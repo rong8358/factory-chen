@@ -76,7 +76,7 @@
   }
 
   /* 團隊 */
-  .team { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .team { display: grid; grid-template-columns: 1fr; gap: 12px; max-width: 320px; }
   .member { background: #fff; color: var(--text); border-radius: var(--radius) var(--radius) 0 0; overflow: hidden; display: flex; flex-direction: column; }
   .member img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center top; display: block; background: #eee; }
   .member-body { padding: 14px 12px 16px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
@@ -87,7 +87,7 @@
   .member .btn { margin-top: auto; min-height: 48px; font-size: 16px; padding: 8px 10px; font-family: "Inter", sans-serif; }
   .member-wrap { padding-top: 12px; }
   @media (min-width: 640px) {
-    .team { gap: 24px; max-width: 760px; }
+    .team { gap: 24px; max-width: 360px; }
     .member-body { padding: 20px; }
     .member .btn { font-size: 18px; }
   }
@@ -258,15 +258,6 @@
 
     <div class="member-wrap" id="team">
       <div class="team">
-        <div class="member">
-          <img src="da-chen.jpg" alt="大陳 陳智偉">
-          <div class="member-body">
-            <div class="member-nick">大陳</div>
-            <div class="member-name">陳智偉 <span>經理</span></div>
-            <div class="member-co">有巢氏房屋<br>桃園經國特區加盟店</div>
-            <a class="btn btn-navy" href="tel:0936952885">📞 0936-952-885</a>
-          </div>
-        </div>
         <div class="member">
           <img src="xiao-chen.jpg" alt="小陳 陳昱榕">
           <div class="member-body">
@@ -487,7 +478,6 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 3C6.48 3 2 6.6 2 11.03c0 3.97 3.55 7.3 8.35 7.93.33.07.77.22.88.5.1.25.07.64.03.9l-.14.85c-.04.25-.2.98.86.53 1.06-.45 5.73-3.37 7.82-5.78C21.25 14.4 22 12.8 22 11.03 22 6.6 17.52 3 12 3z"/><path fill="#06C755" d="M7 9.2h1v3.6h2v.9H7zm4 0h1v4.5h-1zm2 0h.9l2 2.8V9.2h1v4.5h-.9l-2-2.8v2.8h-1zm5.3 0h3v.9h-2v.9h2v.9h-2v.9h2v.9h-3z"/></svg>
           加 LINE 聊聊
         </a>
-        <a class="btn btn-navy" href="tel:0936952885">打給大陳 0936-952-885</a>
         <a class="btn btn-navy" href="tel:0928477808">打給小陳 0928-477-808</a>
         <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=桃園市桃園區經國二路89號" target="_blank" rel="noopener">用 Google 地圖導航到店</a>
       </div>
@@ -499,7 +489,6 @@
 <footer>
   <div class="wrap">
     <strong>廠房大小陳｜企業找廠顧問</strong><br>
-    大陳 陳智偉 經理｜有巢氏房屋 桃園經國特區加盟店｜(99)登字第146418號<br>
     小陳 陳昱榕 經理｜昱達工商地產股份有限公司｜(98)登字第130433號<br>
     桃園市桃園區經國二路 89 號
   </div>
