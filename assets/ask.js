@@ -39,7 +39,7 @@
   ];
   // 這些一律請本人回
   const PERSONAL = ['價格', '價錢', '行情', '便宜', '殺價', '議價', '能不能談', '底價', '稅', '貸款', '法規'];
-  const FALLBACK = '這個要看實際狀況，請 LINE 問我們，小陳親自回您。';
+  const FALLBACK = '這個要看實際狀況，請 LINE 問我們，大陳小陳親自回您。';
 
   const css = `
   .ask-fab{position:fixed;right:16px;bottom:84px;z-index:70;display:flex;align-items:center;gap:8px;
@@ -85,7 +85,7 @@
       <button class="ask-close" type="button" aria-label="關閉">×</button></div>
     <div class="ask-body" id="askBody"></div>
     <form class="ask-form" id="askForm"><input id="askInput" placeholder="打字問，或點上面的問題" autocomplete="off"><button type="submit">送出</button></form>
-    <div class="ask-note">個案、價格、行情、法規判斷，會請小陳本人回您。</div>`;
+    <div class="ask-note">個案、價格、行情、法規判斷，會請大陳小陳本人回您。</div>`;
 
   document.body.appendChild(fab);
   document.body.appendChild(panel);
