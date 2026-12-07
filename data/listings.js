@@ -1,4 +1,4 @@
-window.LISTINGS_UPDATED = "2026-12-06 11:20";
+window.LISTINGS_UPDATED = "2026-12-07 11:24";
 window.LISTINGS = [
   {
     "id": "11256",
@@ -26,6 +26,31 @@ window.LISTINGS = [
       "3. 建物使用約390坪"
     ],
     "code": "UA11215486",
+    "dealLabel": "買賣"
+  },
+  {
+    "id": "11254",
+    "deal": "售",
+    "type": "工業廠房",
+    "city": "桃園市",
+    "district": "蘆竹區",
+    "title": "蘆竹852近捷運挑高廠房",
+    "building": 794.0,
+    "land": 852.0,
+    "priceText": "3.92 億",
+    "priceWan": 39200.0,
+    "thumb": "https://www.yuda89.com/image.php?file=upload/house/11254_346083.jpg&w=500&h=375",
+    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=11254&m=0928477808&obj_type=1",
+    "photos": [
+      "https://www.yuda89.com/upload/house/11254_346083.jpg",
+      "https://www.yuda89.com/upload/house/11254_822763.jpg"
+    ],
+    "features": [
+      "1. 蘆竹區挑高RC大腹地廠房",
+      "2. 廠房挑高開闊 廠況好樓板載重強",
+      "3. 貨梯2噸 有吊窗口"
+    ],
+    "code": "UA11215485",
     "dealLabel": "買賣"
   },
   {
@@ -13721,30 +13746,28 @@ window.LISTINGS = [
     "dealLabel": "買賣"
   },
   {
-    "id": "6004",
-    "deal": "售",
-    "type": "工業用地",
+    "id": "11255",
+    "deal": "租",
+    "type": "倉庫廠房",
     "city": "桃園市",
-    "district": "大溪區",
-    "title": "大溪信義82三角窗工業地",
-    "building": null,
-    "land": 82.0,
-    "priceText": "2280 萬",
-    "priceWan": 2280.0,
-    "thumb": "https://www.yuda89.com/image.php?file=upload/house/6004_490204.jpg&w=500&h=375",
-    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=6004&m=0928477808&obj_type=1",
+    "district": "大園區",
+    "title": "青埔1000大腹地挑高廠房",
+    "building": 1000.0,
+    "land": 1346.0,
+    "priceText": "46 萬",
+    "priceWan": 46.0,
+    "thumb": "https://www.yuda89.com/image.php?file=upload/house/11255_873751.jpg&w=500&h=375",
+    "source": "https://www.yuda89.com/rent-detail_p.php?obj_num=11255&m=0928477808&obj_type=2",
     "photos": [
-      "https://www.yuda89.com/upload/house/6004_490204.jpg",
-      "https://www.yuda89.com/upload/house/6004_323392.jpg"
+      "https://www.yuda89.com/upload/house/11255_873751.jpg",
+      "https://www.yuda89.com/upload/house/11255_945830.jpg"
     ],
     "features": [
-      "1.正二十米路大路邊",
-      "2.大路邊店面效益",
-      "3.地形方正好規劃",
-      "4.大車停靠上下貨便利"
+      "1. 近青埔交流道",
+      "2. 建物面積約800坪"
     ],
-    "code": "UA40413096",
-    "dealLabel": "買賣"
+    "code": "UB11215527",
+    "dealLabel": "出租"
   },
   {
     "id": "11252",
@@ -17275,11 +17298,11 @@ window.LISTINGS = [
     "type": "倉庫廠房",
     "city": "新北市",
     "district": "林口區",
-    "title": "林口200挑高倉庫",
-    "building": 200.0,
+    "title": "林口297挑高倉庫(可分租)",
+    "building": 297.0,
     "land": 2985.0,
-    "priceText": "10.5 萬",
-    "priceWan": 10.5,
+    "priceText": "16.2 萬",
+    "priceWan": 16.2,
     "thumb": "https://www.yuda89.com/image.php?file=upload/house/10865_180152.jpg&w=500&h=375",
     "source": "https://www.yuda89.com/rent-detail_p.php?obj_num=10865&m=0928477808&obj_type=2",
     "photos": [
@@ -17289,8 +17312,8 @@ window.LISTINGS = [
       "https://www.yuda89.com/upload/house/10865_509811.jpg"
     ],
     "features": [
-      "1. 室內使用坪數約185坪",
-      "2. 腹地約15坪(不計價)",
+      "1. 室內使用坪數約297坪",
+      "2. 腹地共用(不計價)",
       "3. 歐翼車20呎可進出",
       "4. 近林口市區"
     ],
