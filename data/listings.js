@@ -1,5 +1,34 @@
-window.LISTINGS_UPDATED = "2026-12-09 14:49";
+window.LISTINGS_UPDATED = "2026-12-10 18:32";
 window.LISTINGS = [
+  {
+    "id": "11266",
+    "deal": "售",
+    "type": "工業廠房",
+    "city": "桃園市",
+    "district": "龍潭區",
+    "title": "龍潭4928挑高12米鋼構廠房",
+    "building": 907.0,
+    "land": 4928.0,
+    "priceText": "5.4208 億",
+    "priceWan": 54208.0,
+    "thumb": "https://www.yuda89.com/image.php?file=upload/house/11266_508056.jpg&w=500&h=375",
+    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=11266&m=0928477808&obj_type=1",
+    "photos": [
+      "https://www.yuda89.com/upload/house/11266_508056.jpg",
+      "https://www.yuda89.com/upload/house/11266_346055.jpg",
+      "https://www.yuda89.com/upload/house/11266_166370.jpg",
+      "https://www.yuda89.com/upload/house/11266_584659.jpg",
+      "https://www.yuda89.com/upload/house/11266_763984.jpg"
+    ],
+    "features": [
+      "1.近高原交流道約5分鐘 交通便利",
+      "2.廠房兩棟 可使用面積近千坪 挑高各9米12米",
+      "3.雙面臨路 40呎貨櫃進出方便",
+      "4. 另有辦公室及員工宿舍等"
+    ],
+    "code": "UA11215018",
+    "dealLabel": "買賣"
+  },
   {
     "id": "11262",
     "deal": "售",
@@ -7173,34 +7202,6 @@ window.LISTINGS = [
     "dealLabel": "買賣"
   },
   {
-    "id": "10508",
-    "deal": "售",
-    "type": "工業廠房",
-    "city": "桃園市",
-    "district": "桃園區",
-    "title": "龜山工業區526甲工廠房",
-    "building": 657.0,
-    "land": 526.0,
-    "priceText": "2.3 億",
-    "priceWan": 23000.0,
-    "thumb": "https://www.yuda89.com/image.php?file=upload/house/10508_821107.jpg&w=500&h=375",
-    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=10508&m=0928477808&obj_type=1",
-    "photos": [
-      "https://www.yuda89.com/upload/house/10508_821107.jpg",
-      "https://www.yuda89.com/upload/house/10508_628698.jpg",
-      "https://www.yuda89.com/upload/house/10508_282102.jpg",
-      "https://www.yuda89.com/upload/house/10508_232721.jpg"
-    ],
-    "features": [
-      "1.正龜山工業區 稀有釋出",
-      "2.地形方正 廠況優 可直接使用",
-      "3.近市區後站精華地段",
-      "4.近八德交流道約3KM"
-    ],
-    "code": "UA30615238",
-    "dealLabel": "買賣"
-  },
-  {
     "id": "10502",
     "deal": "售",
     "type": "工業廠房",
@@ -7435,7 +7436,7 @@ window.LISTINGS = [
       "3.廠區使用寬深正方 好使用",
       "4.科技電子業也適用"
     ],
-    "code": "UA30515214",
+    "code": "UA10515214",
     "dealLabel": "買賣"
   },
   {
@@ -8377,7 +8378,7 @@ window.LISTINGS = [
       "3. 臨12米路 土地方正好規劃 五大管線 水泥皆鋪設完成",
       "4. 備有滯洪池 蓄水池 汙水處理 管理服務區等 規劃完善"
     ],
-    "code": "UA10415120",
+    "code": "UA30415120",
     "dealLabel": "買賣"
   },
   {
@@ -8403,7 +8404,7 @@ window.LISTINGS = [
       "3. 臨12米路 土地方正好規劃 五大管線 水泥皆鋪設完成",
       "4. 備有滯洪池 蓄水池 汙水處理 管理服務區等 規劃完善"
     ],
-    "code": "UA10415119",
+    "code": "UA30415119",
     "dealLabel": "買賣"
   },
   {
@@ -9681,7 +9682,7 @@ window.LISTINGS = [
       "3.可售後租回 穩定收租 出口旁 具增值性",
       "4.總部 辦公室 製作工廠 倉庫規劃建置齊全"
     ],
-    "code": "UA30115019",
+    "code": "UA10115019",
     "dealLabel": "買賣"
   },
   {
@@ -11190,7 +11191,7 @@ window.LISTINGS = [
       "5.不僅供廠務使用 也可做辦公及簡易宿舍",
       "6.座落工業重劃區 鄰近興豐公園 生活與商務條件兼備"
     ],
-    "code": "UA30814251",
+    "code": "UA10814251",
     "dealLabel": "買賣"
   },
   {
@@ -11492,7 +11493,7 @@ window.LISTINGS = [
       "3.大面寬 地形方正好規劃",
       "4.多元產業運用 容許值高"
     ],
-    "code": "UA30714209",
+    "code": "UA10714209",
     "dealLabel": "買賣"
   },
   {
@@ -12688,33 +12689,6 @@ window.LISTINGS = [
     "dealLabel": "買賣"
   },
   {
-    "id": "7172",
-    "deal": "售",
-    "type": "工業用地",
-    "city": "桃園市",
-    "district": "楊梅區",
-    "title": "楊梅梅獅路1879工業用地",
-    "building": null,
-    "land": 1879.0,
-    "priceText": "3.15 億",
-    "priceWan": 31500.0,
-    "thumb": "https://www.yuda89.com/image.php?file=upload/house/7172_151220.jpg&w=500&h=375",
-    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=7172&m=0928477808&obj_type=1",
-    "photos": [
-      "https://www.yuda89.com/upload/house/7172_151220.jpg",
-      "https://www.yuda89.com/upload/house/7172_101632.jpg"
-    ],
-    "features": [
-      "1.近埔心交流道",
-      "2.附建照及水保回饋金已繳納",
-      "3.臨路大 大車進出沒問題",
-      "4.地型方正好規劃",
-      "5.附近有多間大型企業進駐"
-    ],
-    "code": "UA10114012",
-    "dealLabel": "買賣"
-  },
-  {
     "id": "7118",
     "deal": "售",
     "type": "農業用地",
@@ -13745,6 +13719,67 @@ window.LISTINGS = [
     "dealLabel": "買賣"
   },
   {
+    "id": "6172",
+    "deal": "售",
+    "type": "工業廠房",
+    "city": "桃園市",
+    "district": "八德區",
+    "title": "八德435氣派新穎廠房",
+    "building": 1530.0,
+    "land": 435.0,
+    "priceText": "4.98 億",
+    "priceWan": 49800.0,
+    "thumb": "https://www.yuda89.com/image.php?file=upload/house/6172_900789.jpg&w=500&h=375",
+    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=6172&m=0928477808&obj_type=1",
+    "photos": [
+      "https://www.yuda89.com/upload/house/6172_900789.jpg",
+      "https://www.yuda89.com/upload/house/6172_645569.jpg",
+      "https://www.yuda89.com/upload/house/6172_761451.png",
+      "https://www.yuda89.com/upload/house/6172_128722.png",
+      "https://www.yuda89.com/upload/house/6172_431165.jpg"
+    ],
+    "features": [
+      "1.廠房氣派新穎 適合企業總部",
+      "2.近廣豐商圈 捷運綠線G05站",
+      "3.目前出租中 高投報率",
+      "4.本區稀有廠房出售"
+    ],
+    "code": "UA20513136",
+    "dealLabel": "買賣"
+  },
+  {
+    "id": "11265",
+    "deal": "租",
+    "type": "倉庫廠房",
+    "city": "桃園市",
+    "district": "龜山區",
+    "title": "龜山550挑高物流倉儲空間",
+    "building": 550.0,
+    "land": 1026.0,
+    "priceText": "30 萬",
+    "priceWan": 30.0,
+    "thumb": "https://www.yuda89.com/image.php?file=upload/house/11265_341529.jpg&w=500&h=375",
+    "source": "https://www.yuda89.com/rent-detail_p.php?obj_num=11265&m=0928477808&obj_type=2",
+    "photos": [
+      "https://www.yuda89.com/upload/house/11265_341529.jpg",
+      "https://www.yuda89.com/upload/house/11265_829861.png",
+      "https://www.yuda89.com/upload/house/11265_636570.png",
+      "https://www.yuda89.com/upload/house/11265_350651.png",
+      "https://www.yuda89.com/upload/house/11265_964715.jpg"
+    ],
+    "features": [
+      "1.室內空間約550坪",
+      "2.大面寬30米 空間運用彈性佳",
+      "3.挑高9米 適合大型貨物儲存",
+      "4.物流車輛可進出",
+      "5.適合:電商物流及第三方物流業者",
+      "6.適合:大型商品倉儲及配送中心",
+      "7.適合:貨物暫存 轉運及周轉中心"
+    ],
+    "code": "UB11215530",
+    "dealLabel": "出租"
+  },
+  {
     "id": "11258",
     "deal": "租",
     "type": "倉庫廠房",
@@ -14597,8 +14632,8 @@ window.LISTINGS = [
     "title": "林口350挑高鋼構倉庫",
     "building": 350.0,
     "land": 2516.0,
-    "priceText": "16.8 萬",
-    "priceWan": 16.8,
+    "priceText": "15.8 萬",
+    "priceWan": 15.8,
     "thumb": "https://www.yuda89.com/image.php?file=upload/house/11188_409276.jpg&w=500&h=375",
     "source": "https://www.yuda89.com/rent-detail_p.php?obj_num=11188&m=0928477808&obj_type=2",
     "photos": [
@@ -18853,7 +18888,7 @@ window.LISTINGS = [
       "4.有大腹地可以使用",
       "5.也有3.5噸貨車專用梯"
     ],
-    "code": "UB30615278",
+    "code": "UB10615278",
     "dealLabel": "出租"
   },
   {
@@ -19175,61 +19210,6 @@ window.LISTINGS = [
       "5.使用坪數大 好規劃"
     ],
     "code": "UB10615251",
-    "dealLabel": "出租"
-  },
-  {
-    "id": "10530",
-    "deal": "租",
-    "type": "工業廠房",
-    "city": "桃園市",
-    "district": "楊梅區",
-    "title": "楊梅全新挑高588鋼構廠",
-    "building": 400.0,
-    "land": 588.0,
-    "priceText": "45 萬",
-    "priceWan": 45.0,
-    "thumb": "https://www.yuda89.com/image.php?file=upload/house/10530_439939.jpg&w=500&h=375",
-    "source": "https://www.yuda89.com/rent-detail_p.php?obj_num=10530&m=0928477808&obj_type=2",
-    "photos": [
-      "https://www.yuda89.com/upload/house/10530_439939.jpg",
-      "https://www.yuda89.com/upload/house/10530_804315.jpg"
-    ],
-    "features": [
-      "1.全新丁建挑高廠房 地形方正",
-      "2.臨路10米 大貨車進出卸貨方便",
-      "3.距離楊梅交流道車程約10分鐘",
-      "4.廠房周邊腹地可停大貨車"
-    ],
-    "code": "UB10914355",
-    "dealLabel": "出租"
-  },
-  {
-    "id": "10526",
-    "deal": "租",
-    "type": "工業廠房",
-    "city": "新北市",
-    "district": "林口區",
-    "title": "林口工二621廠房",
-    "building": 621.0,
-    "land": 370.0,
-    "priceText": "45 萬",
-    "priceWan": 45.0,
-    "thumb": "https://www.yuda89.com/image.php?file=upload/house/10526_695802.jpg&w=500&h=375",
-    "source": "https://www.yuda89.com/rent-detail_p.php?obj_num=10526&m=0928477808&obj_type=2",
-    "photos": [
-      "https://www.yuda89.com/upload/house/10526_695802.jpg",
-      "https://www.yuda89.com/upload/house/10526_528304.jpg",
-      "https://www.yuda89.com/upload/house/10526_597157.jpg",
-      "https://www.yuda89.com/upload/house/10526_367032.jpg",
-      "https://www.yuda89.com/upload/house/10526_176391.jpg"
-    ],
-    "features": [
-      "1. 10米路大車可通行。",
-      "2. 廠況良好 可直接使用。",
-      "3. 可停40呎貨櫃。",
-      "4. 近市區 好招工。"
-    ],
-    "code": "UB10615247",
     "dealLabel": "出租"
   },
   {
@@ -20020,7 +20000,7 @@ window.LISTINGS = [
       "4. Google資訊楊梅交流道2.2公里開車6分鐘",
       "5. 可整棟租(65萬) 可分開租(32.5萬)"
     ],
-    "code": "UB30315104",
+    "code": "UB10315104",
     "dealLabel": "出租"
   },
   {
@@ -20122,8 +20102,8 @@ window.LISTINGS = [
     "title": "莊敬路透店",
     "building": 114.0,
     "land": null,
-    "priceText": "16 萬",
-    "priceWan": 16.0,
+    "priceText": "10 萬",
+    "priceWan": 10.0,
     "thumb": "https://www.yuda89.com/image.php?file=upload/house/9615_162864.jpg&w=500&h=375",
     "source": "https://www.yuda89.com/rent-detail_p.php?obj_num=9615&m=0928477808&obj_type=2",
     "photos": [
@@ -21259,7 +21239,7 @@ window.LISTINGS = [
       "3.曾獲ISO 9001與OHSAS‑18001認證之科技廠",
       "4.廠房面寬達35米 臨路大出入便利"
     ],
-    "code": "UB30814327",
+    "code": "UB10814327",
     "dealLabel": "出租"
   },
   {
