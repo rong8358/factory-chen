@@ -1,4 +1,4 @@
-window.LISTINGS_UPDATED = "2026-12-11 19:47";
+window.LISTINGS_UPDATED = "2026-12-12 20:08";
 window.LISTINGS = [
   {
     "id": "11266",
@@ -19107,66 +19107,6 @@ window.LISTINGS = [
       "6.超值租金 每月只要25萬元"
     ],
     "code": "UB10615259",
-    "dealLabel": "出租"
-  },
-  {
-    "id": "10561",
-    "deal": "租",
-    "type": "工業廠房",
-    "city": "新北市",
-    "district": "土城區",
-    "title": "近土城工業區透天廠房",
-    "building": 500.0,
-    "land": null,
-    "priceText": "26 萬",
-    "priceWan": 26.0,
-    "thumb": "https://www.yuda89.com/image.php?file=upload/house/10561_470887.jpg&w=500&h=375",
-    "source": "https://www.yuda89.com/rent-detail_p.php?obj_num=10561&m=0928477808&obj_type=2",
-    "photos": [
-      "https://www.yuda89.com/upload/house/10561_470887.jpg",
-      "https://www.yuda89.com/upload/house/10561_802865.jpg",
-      "https://www.yuda89.com/upload/house/10561_552226.jpg",
-      "https://www.yuda89.com/upload/house/10561_131056.jpg",
-      "https://www.yuda89.com/upload/house/10561_639913.jpg"
-    ],
-    "features": [
-      "1.臨台65及土城交流道 交通便利",
-      "2.廠房格局方正 使用坪數達500坪",
-      "3.備有大電力 及消防 二樓備有吊料口",
-      "4.乙種工業廠房 可依法申請廠登",
-      "5.前後皆有腹地 停車卸貨沒問題"
-    ],
-    "code": "UB10615258",
-    "dealLabel": "出租"
-  },
-  {
-    "id": "10558",
-    "deal": "租",
-    "type": "倉庫廠房",
-    "city": "新北市",
-    "district": "泰山區",
-    "title": "近五股交流道物流倉庫",
-    "building": 1200.0,
-    "land": 600.0,
-    "priceText": "42 萬",
-    "priceWan": 42.0,
-    "thumb": "https://www.yuda89.com/image.php?file=upload/house/10558_704815.jpg&w=500&h=375",
-    "source": "https://www.yuda89.com/rent-detail_p.php?obj_num=10558&m=0928477808&obj_type=2",
-    "photos": [
-      "https://www.yuda89.com/upload/house/10558_704815.jpg",
-      "https://www.yuda89.com/upload/house/10558_804157.jpg",
-      "https://www.yuda89.com/upload/house/10558_567614.jpg",
-      "https://www.yuda89.com/upload/house/10558_279512.jpg",
-      "https://www.yuda89.com/upload/house/10558_836842.jpg"
-    ],
-    "features": [
-      "1.近五股交流道 台65 台1線 交通便利",
-      "2.廠房土地600坪 前方和側邊有腹地 好停車卸貨",
-      "3.有夾層 每層使用400坪",
-      "4.有貨梯1部 消防 辦公室 可立即使用",
-      "5.有四個進出貨鐵門 使用方便"
-    ],
-    "code": "UB10615257",
     "dealLabel": "出租"
   },
   {
