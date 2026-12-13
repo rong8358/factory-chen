@@ -1,4 +1,4 @@
-window.LISTINGS_UPDATED = "2026-12-12 20:08";
+window.LISTINGS_UPDATED = "2026-12-13 17:51";
 window.LISTINGS = [
   {
     "id": "11266",
@@ -6914,34 +6914,6 @@ window.LISTINGS = [
     "dealLabel": "買賣"
   },
   {
-    "id": "10560",
-    "deal": "售",
-    "type": "農業用地",
-    "city": "桃園市",
-    "district": "八德區",
-    "title": "八德交流道榮興路一般農地",
-    "building": null,
-    "land": 1470.0,
-    "priceText": "1.2056 億",
-    "priceWan": 12056.0,
-    "thumb": "https://www.yuda89.com/image.php?file=upload/house/10560_896619.jpg&w=500&h=375",
-    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=10560&m=0928477808&obj_type=1",
-    "photos": [
-      "https://www.yuda89.com/upload/house/10560_896619.jpg",
-      "https://www.yuda89.com/upload/house/10560_892114.jpg",
-      "https://www.yuda89.com/upload/house/10560_929157.jpg",
-      "https://www.yuda89.com/upload/house/10560_443849.jpg"
-    ],
-    "features": [
-      "1. 八德交流道一般農業區農地1470坪",
-      "2. 鄰近八德興豐路碑塘生態公園",
-      "3. 正6米路 地面寬平坦 超大面寬",
-      "4. 自用節稅皆適宜"
-    ],
-    "code": "UE10615101",
-    "dealLabel": "買賣"
-  },
-  {
     "id": "10556",
     "deal": "售",
     "type": "工業廠房",
@@ -13759,6 +13731,40 @@ window.LISTINGS = [
       "4.大車停靠上下貨便利"
     ],
     "code": "UA40413096",
+    "dealLabel": "買賣"
+  },
+  {
+    "id": "5952",
+    "deal": "售",
+    "type": "工業用地",
+    "city": "桃園市",
+    "district": "楊梅區",
+    "title": "楊梅940工業地",
+    "building": null,
+    "land": 940.0,
+    "priceText": "1.9 億",
+    "priceWan": 19000.0,
+    "thumb": "https://www.yuda89.com/image.php?file=upload/house/5952_415796.jpg&w=500&h=375",
+    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=5952&m=0928477808&obj_type=1",
+    "photos": [
+      "https://www.yuda89.com/upload/house/5952_415796.jpg",
+      "https://www.yuda89.com/upload/house/5952_630128.jpg",
+      "https://www.yuda89.com/upload/house/5952_294141.jpg"
+    ],
+    "features": [
+      "楊梅940稀有一字工業地",
+      "★案件編號：UA20313081",
+      "★銷售總價：16463萬",
+      "★土地面積：940坪",
+      "★交通系統：台31",
+      "★案件說明：",
+      "1.少有開價一字頭工業地",
+      "2.近富岡市區",
+      "3.近台31臨十米路",
+      "【照片為道路及其他廠房】",
+      "【面積為謄本加增建面積】"
+    ],
+    "code": "UA10313081",
     "dealLabel": "買賣"
   },
   {
