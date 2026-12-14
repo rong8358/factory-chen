@@ -1,4 +1,4 @@
-window.LISTINGS_UPDATED = "2026-12-13 17:51";
+window.LISTINGS_UPDATED = "2026-12-14 18:12";
 window.LISTINGS = [
   {
     "id": "11266",
@@ -11675,8 +11675,8 @@ window.LISTINGS = [
     "title": "龜山638工業地",
     "building": null,
     "land": 638.0,
-    "priceText": "1.98 億",
-    "priceWan": 19800.0,
+    "priceText": "1.78 億",
+    "priceWan": 17800.0,
     "thumb": "https://www.yuda89.com/image.php?file=upload/house/7974_365023.jpg&w=500&h=375",
     "source": "https://www.yuda89.com/house-detail_p.php?obj_num=7974&m=0928477808&obj_type=1",
     "photos": [
@@ -11692,7 +11692,7 @@ window.LISTINGS = [
       "4. 位處龜山工業熱區 發展成熟穩定",
       "5. 稀有中坪數釋出 投資自用兩相宜"
     ],
-    "code": "UA30614169",
+    "code": "UA10614169",
     "dealLabel": "買賣"
   },
   {
@@ -14615,35 +14615,6 @@ window.LISTINGS = [
     "dealLabel": "出租"
   },
   {
-    "id": "11190",
-    "deal": "租",
-    "type": "工業廠房",
-    "city": "桃園市",
-    "district": "八德區",
-    "title": "八德450大面寬邊間廠房",
-    "building": 450.0,
-    "land": 318.0,
-    "priceText": "30 萬",
-    "priceWan": 30.0,
-    "thumb": "https://www.yuda89.com/image.php?file=upload/house/11190_813455.jpg&w=500&h=375",
-    "source": "https://www.yuda89.com/rent-detail_p.php?obj_num=11190&m=0928477808&obj_type=2",
-    "photos": [
-      "https://www.yuda89.com/upload/house/11190_813455.jpg",
-      "https://www.yuda89.com/upload/house/11190_351269.jpg",
-      "https://www.yuda89.com/upload/house/11190_861926.jpg",
-      "https://www.yuda89.com/upload/house/11190_902213.jpg",
-      "https://www.yuda89.com/upload/house/11190_248122.jpg"
-    ],
-    "features": [
-      "1. 稀有RC挑高廠房",
-      "2. 備腹地大車好停放",
-      "3. 大面寬 方正好規劃",
-      "4. 近台1線 桃園醫院 交通便利"
-    ],
-    "code": "UB11115502",
-    "dealLabel": "出租"
-  },
-  {
     "id": "11188",
     "deal": "租",
     "type": "倉庫廠房",
@@ -16463,36 +16434,6 @@ window.LISTINGS = [
       "4. 適合倉儲物流業 停車場"
     ],
     "code": "UB11015425",
-    "dealLabel": "出租"
-  },
-  {
-    "id": "10986",
-    "deal": "租",
-    "type": "倉庫廠房",
-    "city": "桃園市",
-    "district": "大園區",
-    "title": "台61挑高401倉庫廠房",
-    "building": 401.0,
-    "land": null,
-    "priceText": "20 萬",
-    "priceWan": 20.0,
-    "thumb": "https://www.yuda89.com/image.php?file=upload/house/10986_334609.jpg&w=500&h=375",
-    "source": "https://www.yuda89.com/rent-detail_p.php?obj_num=10986&m=0928477808&obj_type=2",
-    "photos": [
-      "https://www.yuda89.com/upload/house/10986_334609.jpg",
-      "https://www.yuda89.com/upload/house/10986_100377.jpg",
-      "https://www.yuda89.com/upload/house/10986_777132.jpg",
-      "https://www.yuda89.com/upload/house/10986_639948.jpg",
-      "https://www.yuda89.com/upload/house/10986_384109.jpg"
-    ],
-    "features": [
-      "1. 近台61 大園工業區 南北往來便利",
-      "2. 適合物流 倉儲使用",
-      "3. 門前有腹地方便貨車上下貨",
-      "4. 全新消防幫浦 電力設備完善 立即進駐",
-      "5. 現況為全新300坪挑高廠房 鐵捲門高5*5米"
-    ],
-    "code": "UB11015424",
     "dealLabel": "出租"
   },
   {
@@ -19031,33 +18972,6 @@ window.LISTINGS = [
     "dealLabel": "出租"
   },
   {
-    "id": "10572",
-    "deal": "租",
-    "type": "工業廠房",
-    "city": "桃園市",
-    "district": "平鎮區",
-    "title": "平鎮工業區800廠房",
-    "building": 800.0,
-    "land": null,
-    "priceText": "120 萬",
-    "priceWan": 120.0,
-    "thumb": "https://www.yuda89.com/image.php?file=upload/house/10572_229844.jpg&w=500&h=375",
-    "source": "https://www.yuda89.com/rent-detail_p.php?obj_num=10572&m=0928477808&obj_type=2",
-    "photos": [
-      "https://www.yuda89.com/upload/house/10572_229844.jpg",
-      "https://www.yuda89.com/upload/house/10572_995174.jpg"
-    ],
-    "features": [
-      "1. 距龍科三約4公里",
-      "2. 此為分租廠房 出租範圍為1樓",
-      "3. 實際使用面積為800坪 不計算其他公設",
-      "4.有警衛室管理員",
-      "5.管理費一個月12萬"
-    ],
-    "code": "UB10615262",
-    "dealLabel": "出租"
-  },
-  {
     "id": "10566",
     "deal": "租",
     "type": "工業廠房",
@@ -19168,6 +19082,35 @@ window.LISTINGS = [
       "5.臨12米路"
     ],
     "code": "UB10615244",
+    "dealLabel": "出租"
+  },
+  {
+    "id": "10478",
+    "deal": "租",
+    "type": "店面",
+    "city": "桃園市",
+    "district": "桃園區",
+    "title": "藝文特區獨棟透天店面",
+    "building": 440.0,
+    "land": null,
+    "priceText": "70 萬",
+    "priceWan": 70.0,
+    "thumb": "https://www.yuda89.com/image.php?file=upload/house/10478_140400.jpg&w=500&h=375",
+    "source": "https://www.yuda89.com/rent-detail_p.php?obj_num=10478&m=0928477808&obj_type=2",
+    "photos": [
+      "https://www.yuda89.com/upload/house/10478_140400.jpg",
+      "https://www.yuda89.com/upload/house/10478_648466.jpg",
+      "https://www.yuda89.com/upload/house/10478_260605.jpg",
+      "https://www.yuda89.com/upload/house/10478_514346.jpg",
+      "https://www.yuda89.com/upload/house/10478_254285.jpg"
+    ],
+    "features": [
+      "1. 獨棟使用 好規劃",
+      "2. 藝文特區商圈 生活機能佳",
+      "3. 有腹地可停車 停車免煩惱",
+      "4. 室內可自行重新規劃"
+    ],
+    "code": "UB10615232",
     "dealLabel": "出租"
   },
   {
