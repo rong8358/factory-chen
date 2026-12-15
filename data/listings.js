@@ -1,4 +1,4 @@
-window.LISTINGS_UPDATED = "2026-12-14 18:12";
+window.LISTINGS_UPDATED = "2026-12-16 00:18";
 window.LISTINGS = [
   {
     "id": "11266",
@@ -11355,7 +11355,7 @@ window.LISTINGS = [
       "4.可分割出售1000坪以上 先以東側先分割出售",
       "5.近楊梅交流道 倉儲物流也合適"
     ],
-    "code": "UA30714211",
+    "code": "UA10714211",
     "dealLabel": "買賣"
   },
   {
@@ -18969,64 +18969,6 @@ window.LISTINGS = [
       "5. 近樹林交流道一公里"
     ],
     "code": "UB10615263",
-    "dealLabel": "出租"
-  },
-  {
-    "id": "10566",
-    "deal": "租",
-    "type": "工業廠房",
-    "city": "新北市",
-    "district": "樹林區",
-    "title": "樹林全新獨棟92乙工廠房",
-    "building": 92.0,
-    "land": 183.0,
-    "priceText": "12 萬",
-    "priceWan": 12.0,
-    "thumb": "https://www.yuda89.com/image.php?file=upload/house/10566_698163.jpg&w=500&h=375",
-    "source": "https://www.yuda89.com/rent-detail_p.php?obj_num=10566&m=0928477808&obj_type=2",
-    "photos": [
-      "https://www.yuda89.com/upload/house/10566_698163.jpg",
-      "https://www.yuda89.com/upload/house/10566_627467.jpg",
-      "https://www.yuda89.com/upload/house/10566_208597.jpg",
-      "https://www.yuda89.com/upload/house/10566_144140.jpg",
-      "https://www.yuda89.com/upload/house/10566_113504.jpg"
-    ],
-    "features": [
-      "1.全新廠房 廠況佳",
-      "2.門前有空地好停車",
-      "3.備有客梯800KG 1部",
-      "4.近市區 好招工"
-    ],
-    "code": "UB10615260",
-    "dealLabel": "出租"
-  },
-  {
-    "id": "10565",
-    "deal": "租",
-    "type": "倉庫廠房",
-    "city": "新北市",
-    "district": "林口區",
-    "title": "林口合法179倉庫",
-    "building": 179.0,
-    "land": 179.0,
-    "priceText": "25 萬",
-    "priceWan": 25.0,
-    "thumb": "https://www.yuda89.com/image.php?file=upload/house/10565_333952.jpg&w=500&h=375",
-    "source": "https://www.yuda89.com/rent-detail_p.php?obj_num=10565&m=0928477808&obj_type=2",
-    "photos": [
-      "https://www.yuda89.com/upload/house/10565_333952.jpg",
-      "https://www.yuda89.com/upload/house/10565_309010.jpg",
-      "https://www.yuda89.com/upload/house/10565_460145.jpg"
-    ],
-    "features": [
-      "1.鋼構廠房 堅固耐用空間高",
-      "2.優勢地段 臨大馬路旁好找",
-      "3.黃金門戶 ASML園區正路口",
-      "4.使用坪數 179坪大空間使用",
-      "5.多元業態 電商物流餐飲皆宜",
-      "6.超值租金 每月只要25萬元"
-    ],
-    "code": "UB10615259",
     "dealLabel": "出租"
   },
   {
