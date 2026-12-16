@@ -46,6 +46,8 @@
     background:#1E3A5F;color:#fff;border:0;border-radius:999px;padding:12px 18px;font:inherit;font-size:16px;font-weight:700;
     cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.18)}
   .ask-fab svg{width:22px;height:22px}
+  @media(max-width:859px){.ask-fab{right:12px;bottom:88px;width:52px;height:52px;padding:0;justify-content:center;opacity:.92}
+    .ask-fab span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
   @media(min-width:860px){.ask-fab{bottom:24px;right:24px}}
   .ask-panel{position:fixed;right:12px;left:12px;bottom:84px;z-index:80;max-height:min(640px,calc(100vh - 110px));
     background:#fff;border:1px solid #E2E6EC;border-radius:8px;box-shadow:0 8px 28px rgba(0,0,0,.2);
@@ -76,7 +78,7 @@
 
   const fab = document.createElement('button');
   fab.className = 'ask-fab'; fab.type = 'button'; fab.setAttribute('aria-label', '打開問大小陳');
-  fab.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>問大小陳';
+  fab.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg><span>問大小陳</span>';
 
   const panel = document.createElement('div');
   panel.className = 'ask-panel'; panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-label', '問大小陳');
