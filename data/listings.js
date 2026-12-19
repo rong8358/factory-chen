@@ -1,4 +1,4 @@
-window.LISTINGS_UPDATED = "2026-12-18 09:37";
+window.LISTINGS_UPDATED = "2026-12-19 09:21";
 window.LISTINGS = [
   {
     "id": "11266",
@@ -2384,32 +2384,6 @@ window.LISTINGS = [
       "4.廠房面寬方正 適合小型加工 電商倉庫使用"
     ],
     "code": "UA31015428",
-    "dealLabel": "買賣"
-  },
-  {
-    "id": "11017",
-    "deal": "售",
-    "type": "工業廠房",
-    "city": "桃園市",
-    "district": "蘆竹區",
-    "title": "蘆竹223南崁高12米廠房C",
-    "building": 136.0,
-    "land": 223.0,
-    "priceText": "9980 萬",
-    "priceWan": 9980.0,
-    "thumb": "https://www.yuda89.com/image.php?file=upload/house/11017_189255.jpg&w=500&h=375",
-    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=11017&m=0928477808&obj_type=1",
-    "photos": [
-      "https://www.yuda89.com/upload/house/11017_189255.jpg",
-      "https://www.yuda89.com/upload/house/11017_279239.jpg"
-    ],
-    "features": [
-      "1.依法可設立工廠登記(乙工) 超值出售",
-      "2.國1甲工程陸續開標 預計2029完工通車",
-      "3.全新鋼構高12米廠房滴水11米 自用投資出租皆宜",
-      "4.廠房面寬方正 適合加工 電商倉庫使用"
-    ],
-    "code": "UA31015427",
     "dealLabel": "買賣"
   },
   {
@@ -13776,6 +13750,41 @@ window.LISTINGS = [
     "dealLabel": "買賣"
   },
   {
+    "id": "5770",
+    "deal": "售",
+    "type": "工業用地",
+    "city": "新北市",
+    "district": "林口區",
+    "title": "林口工業區917工業地",
+    "building": null,
+    "land": 917.0,
+    "priceText": "5.5 億",
+    "priceWan": 55000.0,
+    "thumb": "https://www.yuda89.com/image.php?file=upload/house/5770_438564.jpg&w=500&h=375",
+    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=5770&m=0928477808&obj_type=1",
+    "photos": [
+      "https://www.yuda89.com/upload/house/5770_438564.jpg",
+      "https://www.yuda89.com/upload/house/5770_715372.jpg"
+    ],
+    "features": [
+      "林口工業區917工業地",
+      "★案件編號：UA30113024",
+      "★銷售總價：55000萬",
+      "★土地面積：917坪",
+      "★交通系統：林口交流道",
+      "★案件說明：",
+      "1.位林口工業區",
+      "2.交通方便 近交流道",
+      "3.買地送廠",
+      "4.工業區內可排污",
+      "5.少有工業區案件",
+      "【照片為道路及其他廠房】",
+      "【面積為謄本加增建面積】"
+    ],
+    "code": "UA10113024",
+    "dealLabel": "買賣"
+  },
+  {
     "id": "11265",
     "deal": "租",
     "type": "倉庫廠房",
@@ -14760,7 +14769,7 @@ window.LISTINGS = [
       "2. 合法廠房 適合倉庫 物流倉儲使用",
       "3. 租金包含一個停車位"
     ],
-    "code": "UB11115499",
+    "code": "UB31115499",
     "dealLabel": "出租"
   },
   {
@@ -14785,7 +14794,7 @@ window.LISTINGS = [
       "2. 合法廠房 適合倉庫 物流倉儲使用",
       "3. 租金包含一個停車位"
     ],
-    "code": "UB11115498",
+    "code": "UB31115498",
     "dealLabel": "出租"
   },
   {
@@ -14810,7 +14819,7 @@ window.LISTINGS = [
       "2. 合法廠房 適合倉庫 物流倉儲使用",
       "3. 租金包含一個停車位"
     ],
-    "code": "UB11115497",
+    "code": "UB31115497",
     "dealLabel": "出租"
   },
   {
@@ -14835,7 +14844,7 @@ window.LISTINGS = [
       "2. 合法廠房 適合倉庫 物流倉儲使用",
       "3. 租金包含一個停車位"
     ],
-    "code": "UB11115496",
+    "code": "UB31115496",
     "dealLabel": "出租"
   },
   {
@@ -19354,60 +19363,6 @@ window.LISTINGS = [
       "6. 車位可另租 3000元/月"
     ],
     "code": "UB30415148",
-    "dealLabel": "出租"
-  },
-  {
-    "id": "10084",
-    "deal": "租",
-    "type": "工業廠房",
-    "city": "桃園市",
-    "district": "楊梅區",
-    "title": "幼獅全新800挑高廠房A+B",
-    "building": 800.0,
-    "land": null,
-    "priceText": "80 萬",
-    "priceWan": 80.0,
-    "thumb": "https://www.yuda89.com/image.php?file=upload/house/10084_871217.jpg&w=500&h=375",
-    "source": "https://www.yuda89.com/rent-detail_p.php?obj_num=10084&m=0928477808&obj_type=2",
-    "photos": [],
-    "features": [],
-    "code": "",
-    "dealLabel": "出租"
-  },
-  {
-    "id": "10082",
-    "deal": "租",
-    "type": "工業廠房",
-    "city": "桃園市",
-    "district": "楊梅區",
-    "title": "幼獅全新364挑高廠房",
-    "building": 364.0,
-    "land": null,
-    "priceText": "36.5 萬",
-    "priceWan": 36.5,
-    "thumb": "https://www.yuda89.com/image.php?file=upload/house/10082_994607.jpg&w=500&h=375",
-    "source": "https://www.yuda89.com/rent-detail_p.php?obj_num=10082&m=0928477808&obj_type=2",
-    "photos": [],
-    "features": [],
-    "code": "",
-    "dealLabel": "出租"
-  },
-  {
-    "id": "10081",
-    "deal": "租",
-    "type": "工業廠房",
-    "city": "桃園市",
-    "district": "楊梅區",
-    "title": "幼獅全新1294挑高廠房",
-    "building": 1294.0,
-    "land": 2071.0,
-    "priceText": "130 萬",
-    "priceWan": 130.0,
-    "thumb": "https://www.yuda89.com/image.php?file=upload/house/10081_565177.jpg&w=500&h=375",
-    "source": "https://www.yuda89.com/rent-detail_p.php?obj_num=10081&m=0928477808&obj_type=2",
-    "photos": [],
-    "features": [],
-    "code": "",
     "dealLabel": "出租"
   },
   {
