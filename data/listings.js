@@ -1,4 +1,4 @@
-window.LISTINGS_UPDATED = "2026-12-20 08:50";
+window.LISTINGS_UPDATED = "2026-12-21 09:20";
 window.LISTINGS = [
   {
     "id": "11266",
@@ -10376,34 +10376,6 @@ window.LISTINGS = [
     "dealLabel": "買賣"
   },
   {
-    "id": "8964",
-    "deal": "售",
-    "type": "住宅",
-    "city": "桃園市",
-    "district": "觀音區",
-    "title": "大潭全新收租電梯透天B",
-    "building": 233.0,
-    "land": null,
-    "priceText": "5600 萬",
-    "priceWan": 5600.0,
-    "thumb": "https://www.yuda89.com/image.php?file=upload/house/8964_576702.jpg&w=500&h=375",
-    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=8964&m=0928477808&obj_type=1",
-    "photos": [
-      "https://www.yuda89.com/upload/house/8964_576702.jpg",
-      "https://www.yuda89.com/upload/house/8964_133368.jpg",
-      "https://www.yuda89.com/upload/house/8964_736844.jpg",
-      "https://www.yuda89.com/upload/house/8964_312224.jpg",
-      "https://www.yuda89.com/upload/house/8964_476394.jpg"
-    ],
-    "features": [
-      "1. 工業區旁,高投報率收租套房",
-      "2. 大面寬,地形方正屋齡新,設備新",
-      "3. 有機車位,停車便利"
-    ],
-    "code": "UD21014001",
-    "dealLabel": "買賣"
-  },
-  {
     "id": "8917",
     "deal": "售",
     "type": "工業廠房",
@@ -10994,32 +10966,6 @@ window.LISTINGS = [
       "6.座落工業重劃區 鄰近興豐公園 生活與商務條件兼備"
     ],
     "code": "UA10814251",
-    "dealLabel": "買賣"
-  },
-  {
-    "id": "8334",
-    "deal": "售",
-    "type": "工業用地",
-    "city": "台中市",
-    "district": "大肚區",
-    "title": "台中王田交流道7866乙工",
-    "building": null,
-    "land": 7866.0,
-    "priceText": "22.4 億",
-    "priceWan": 224000.0,
-    "thumb": "https://www.yuda89.com/image.php?file=upload/house/8334_339319.jpg&w=500&h=375",
-    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=8334&m=0928477808&obj_type=1",
-    "photos": [
-      "https://www.yuda89.com/upload/house/8334_339319.jpg",
-      "https://www.yuda89.com/upload/house/8334_904052.jpg",
-      "https://www.yuda89.com/upload/house/8334_996825.jpg"
-    ],
-    "features": [
-      "1. 臨30米沙田路，交通進出方便",
-      "2. 買工業地送廠房",
-      "3. 鄰近市區、生活機能佳，招工便利"
-    ],
-    "code": "UA10814001",
     "dealLabel": "買賣"
   },
   {
@@ -13782,6 +13728,58 @@ window.LISTINGS = [
       "【面積為謄本加增建面積】"
     ],
     "code": "UA10113024",
+    "dealLabel": "買賣"
+  },
+  {
+    "id": "5710",
+    "deal": "售",
+    "type": "工業廠房",
+    "city": "新北市",
+    "district": "鶯歌區",
+    "title": "鶯歌403高坪效廠房",
+    "building": 527.0,
+    "land": 403.0,
+    "priceText": "2.4 億",
+    "priceWan": 24000.0,
+    "thumb": "https://www.yuda89.com/image.php?file=upload/house/5710_355431.jpg&w=500&h=375",
+    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=5710&m=0928477808&obj_type=1",
+    "photos": [
+      "https://www.yuda89.com/upload/house/5710_355431.jpg",
+      "https://www.yuda89.com/upload/house/5710_421341.jpg",
+      "https://www.yuda89.com/upload/house/5710_317543.jpg"
+    ],
+    "features": [
+      "1. 近交流道及捷運站 交通方便",
+      "2. 前後路方便進出",
+      "3. 有天然瓦斯喔~合用需求者"
+    ],
+    "code": "UA30113004",
+    "dealLabel": "買賣"
+  },
+  {
+    "id": "5669",
+    "deal": "售",
+    "type": "工業用地",
+    "city": "新北市",
+    "district": "林口區",
+    "title": "林口工二旁524工業地",
+    "building": null,
+    "land": 524.0,
+    "priceText": "2.36 億",
+    "priceWan": 23600.0,
+    "thumb": "https://www.yuda89.com/image.php?file=upload/house/5669_822156.jpg&w=500&h=375",
+    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=5669&m=0928477808&obj_type=1",
+    "photos": [
+      "https://www.yuda89.com/upload/house/5669_822156.jpg",
+      "https://www.yuda89.com/upload/house/5669_305321.jpg"
+    ],
+    "features": [
+      "1. 位於五股 泰山 林口 八里的中間點 新北買方最愛",
+      "2. 近台65 台64 林口交流道 五股交流道 交通便利",
+      "3. 十分鐘上林口交流道",
+      "4. 屬於工二工業區未開發北面計劃"
+    ],
+    "code": "UA11212277",
     "dealLabel": "買賣"
   },
   {
