@@ -467,6 +467,47 @@
   </div>
 </section>
 
+<!-- 買方找廠：送出後打開 LINE，訊息自動帶入選好的需求（網站本身不存任何資料） -->
+<section id="find">
+  <div class="wrap">
+    <h2 class="section-title">找廠需求：10 秒告訴我們您要什麼</h2>
+    <p class="section-lead">點選 3 題，我們先從手上的物件幫您挑一輪，再約時間看廠。</p>
+    <form class="owner-form" id="findForm">
+      <fieldset>
+        <legend>1. 要買還是租？</legend>
+        <div class="chips">
+          <label><input type="radio" name="deal" value="買" required><span>買</span></label>
+          <label><input type="radio" name="deal" value="租"><span>租</span></label>
+          <label><input type="radio" name="deal" value="都可以，先了解"><span>都可以</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>2. 需要大約多大？</legend>
+        <div class="chips">
+          <label><input type="radio" name="size" value="100 坪以下" required><span>100 坪以下</span></label>
+          <label><input type="radio" name="size" value="100～300 坪"><span>100～300 坪</span></label>
+          <label><input type="radio" name="size" value="300～600 坪"><span>300～600 坪</span></label>
+          <label><input type="radio" name="size" value="600 坪以上"><span>600 坪以上</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>3. 打算什麼時候用？</legend>
+        <div class="chips">
+          <label><input type="radio" name="when" value="3 個月內" required><span>3 個月內</span></label>
+          <label><input type="radio" name="when" value="半年內"><span>半年內</span></label>
+          <label><input type="radio" name="when" value="1 年內"><span>1 年內</span></label>
+          <label><input type="radio" name="when" value="先看看行情"><span>先看看行情</span></label>
+        </div>
+      </fieldset>
+      <label class="field">想找的區域（選填）
+        <input name="where" placeholder="例如：楊梅、平鎮、觀音工業區">
+      </label>
+      <button class="btn btn-line" type="submit">送出，用 LINE 傳給我們</button>
+      <p class="form-note">按下後會打開 LINE，把上面的內容帶進對話框，您確認後按傳送就好。網站不會留存您的資料。<a href="privacy.html">隱私政策</a></p>
+    </form>
+  </div>
+</section>
+
 <!-- 屋主委託：送出後打開 LINE，訊息自動帶入填好的內容（網站本身不存任何資料） -->
 <section class="section-white" id="owner">
   <div class="wrap">
@@ -560,6 +601,20 @@
       '・大概位置：' + f.get('where'),
     ];
     if (f.get('note').trim()) lines.push('・補充：' + f.get('note').trim());
+    window.open('https://line.me/R/oaMessage/@911quiun/?' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
+  });
+
+  // 買方找廠：組成一段文字，打開 LINE 官方帳號並帶入
+  document.getElementById('findForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    const lines = [
+      '您好，我在找廠房：',
+      '・要' + f.get('deal'),
+      '・大約：' + f.get('size'),
+      '・什麼時候用：' + f.get('when'),
+    ];
+    if (f.get('where').trim()) lines.push('・想找的區域：' + f.get('where').trim());
     window.open('https://line.me/R/oaMessage/@911quiun/?' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
   });
 
