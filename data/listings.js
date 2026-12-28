@@ -1,4 +1,4 @@
-window.LISTINGS_UPDATED = "2026-12-27 09:35";
+window.LISTINGS_UPDATED = "2026-12-28 10:19";
 window.LISTINGS = [
   {
     "id": "11266",
