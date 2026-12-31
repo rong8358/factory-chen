@@ -1,4 +1,4 @@
-window.LISTINGS_UPDATED = "2026-12-30 10:47";
+window.LISTINGS_UPDATED = "2026-12-31 10:31";
 window.LISTINGS = [
   {
     "id": "11266",
@@ -6197,6 +6197,35 @@ window.LISTINGS = [
     "dealLabel": "買賣"
   },
   {
+    "id": "10651",
+    "deal": "售",
+    "type": "工業廠房",
+    "city": "桃園市",
+    "district": "觀音區",
+    "title": "觀音工業區408廠房",
+    "building": 536.0,
+    "land": 408.0,
+    "priceText": "1.4 億",
+    "priceWan": 14000.0,
+    "thumb": "https://www.yuda89.com/image.php?file=upload/house/10651_477172.jpg&w=500&h=375",
+    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=10651&m=0928477808&obj_type=1",
+    "photos": [
+      "https://www.yuda89.com/upload/house/10651_477172.jpg",
+      "https://www.yuda89.com/upload/house/10651_675083.jpg",
+      "https://www.yuda89.com/upload/house/10651_128262.jpg",
+      "https://www.yuda89.com/upload/house/10651_162616.jpg",
+      "https://www.yuda89.com/upload/house/10651_250010.jpg"
+    ],
+    "features": [
+      "1.緊鄰主要幹道 交通機能優",
+      "2.周邊產業聚落密集",
+      "3.臨路寬敞 車輛通行方便",
+      "4.超大使用空間 方正格局"
+    ],
+    "code": "UA10715279",
+    "dealLabel": "買賣"
+  },
+  {
     "id": "10644",
     "deal": "售",
     "type": "工業用地",
@@ -6564,7 +6593,7 @@ window.LISTINGS = [
       "3.正三重光復路黃金地段",
       "4.企業進駐置產首選"
     ],
-    "code": "UA30615244",
+    "code": "UA10615244",
     "dealLabel": "買賣"
   },
   {
@@ -8663,6 +8692,33 @@ window.LISTINGS = [
     "dealLabel": "買賣"
   },
   {
+    "id": "9905",
+    "deal": "售",
+    "type": "工業廠房",
+    "city": "雲林縣",
+    "district": "斗六市",
+    "title": "斗六工業區401廠房",
+    "building": 145.0,
+    "land": 401.0,
+    "priceText": "8421 萬",
+    "priceWan": 8421.0,
+    "thumb": "https://www.yuda89.com/image.php?file=upload/house/9905_928329.jpg&w=500&h=375",
+    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=9905&m=0928477808&obj_type=1",
+    "photos": [
+      "https://www.yuda89.com/upload/house/9905_928329.jpg",
+      "https://www.yuda89.com/upload/house/9905_777014.jpg",
+      "https://www.yuda89.com/upload/house/9905_421130.jpg"
+    ],
+    "features": [
+      "1.正斗六工業區 前有大腹地",
+      "2.多元產業可使用",
+      "3.表面處理 石油類產業 廢棄物產業 無法進駐",
+      "4.鄰近國道3號斗六交流道 可連接台78線東西向"
+    ],
+    "code": "UA10215078",
+    "dealLabel": "買賣"
+  },
+  {
     "id": "9899",
     "deal": "售",
     "type": "住宅",
@@ -9090,32 +9146,6 @@ window.LISTINGS = [
     "dealLabel": "買賣"
   },
   {
-    "id": "9699",
-    "deal": "售",
-    "type": "農業用地",
-    "city": "桃園市",
-    "district": "觀音區",
-    "title": "觀音雙面路大面寬1098美田",
-    "building": null,
-    "land": 1098.0,
-    "priceText": "1970 萬",
-    "priceWan": 1970.0,
-    "thumb": "https://www.yuda89.com/image.php?file=upload/house/9699_921379.jpg&w=500&h=375",
-    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=9699&m=0928477808&obj_type=1",
-    "photos": [
-      "https://www.yuda89.com/upload/house/9699_921379.jpg",
-      "https://www.yuda89.com/upload/house/9699_353311.jpg"
-    ],
-    "features": [
-      "1. 雙面路美田",
-      "2. 大面寬29米 寬敞好規劃利用",
-      "3. 種花 種菜 種幸福",
-      "4. 退休生活 開心農場最佳首選"
-    ],
-    "code": "UE30115019",
-    "dealLabel": "買賣"
-  },
-  {
     "id": "9698",
     "deal": "售",
     "type": "倉庫廠房",
@@ -9482,6 +9512,32 @@ window.LISTINGS = [
       "5. 總租金月收96500元 開價投報4.3%"
     ],
     "code": "UC30115003",
+    "dealLabel": "買賣"
+  },
+  {
+    "id": "9510",
+    "deal": "售",
+    "type": "工業廠房",
+    "city": "桃園市",
+    "district": "觀音區",
+    "title": "觀音337大面寬挑高廠",
+    "building": 0.0,
+    "land": 337.0,
+    "priceText": "1.08 億",
+    "priceWan": 10800.0,
+    "thumb": "https://www.yuda89.com/image.php?file=upload/house/9510_353839.jpg&w=500&h=375",
+    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=9510&m=0928477808&obj_type=1",
+    "photos": [
+      "https://www.yuda89.com/upload/house/9510_353839.jpg",
+      "https://www.yuda89.com/upload/house/9510_798061.jpg"
+    ],
+    "features": [
+      "1.雙面寬挑高鋼構廠",
+      "2.廠況好 可直接進駐",
+      "3.臨大路 進出便利",
+      "4.近台66 台15"
+    ],
+    "code": "UA11214409",
     "dealLabel": "買賣"
   },
   {
@@ -10225,37 +10281,6 @@ window.LISTINGS = [
     "dealLabel": "買賣"
   },
   {
-    "id": "8670",
-    "deal": "售",
-    "type": "住宅",
-    "city": "桃園市",
-    "district": "觀音區",
-    "title": "大潭全新收租電梯透天C",
-    "building": 259.0,
-    "land": null,
-    "priceText": "6800 萬",
-    "priceWan": 6800.0,
-    "thumb": "https://www.yuda89.com/image.php?file=upload/house/8670_374039.jpg&w=500&h=375",
-    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=8670&m=0928477808&obj_type=1",
-    "photos": [
-      "https://www.yuda89.com/upload/house/8670_374039.jpg",
-      "https://www.yuda89.com/upload/house/8670_380913.jpg",
-      "https://www.yuda89.com/upload/house/8670_190518.jpg",
-      "https://www.yuda89.com/upload/house/8670_939980.jpg",
-      "https://www.yuda89.com/upload/house/8670_727779.jpg",
-      "https://www.yuda89.com/upload/house/8670_972670.jpg",
-      "https://www.yuda89.com/upload/house/8670_429556.jpg"
-    ],
-    "features": [
-      "1. 位於工業區旁, 高頭報率收租套房",
-      "2. 緊鄰61快速公路,66東西向快速公路",
-      "3. 大面寬,地形方正,設備新",
-      "4. 有機車位,停車便利"
-    ],
-    "code": "UD20914001",
-    "dealLabel": "買賣"
-  },
-  {
     "id": "8622",
     "deal": "售",
     "type": "工業廠房",
@@ -10988,6 +11013,33 @@ window.LISTINGS = [
     "dealLabel": "買賣"
   },
   {
+    "id": "8183",
+    "deal": "售",
+    "type": "倉庫廠房",
+    "city": "桃園市",
+    "district": "大園區",
+    "title": "大園特目1262挑高倉庫廠房",
+    "building": 352.0,
+    "land": 1262.0,
+    "priceText": "2.3998 億",
+    "priceWan": 23998.0,
+    "thumb": "https://www.yuda89.com/image.php?file=upload/house/8183_685226.jpg&w=500&h=375",
+    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=8183&m=0928477808&obj_type=1",
+    "photos": [
+      "https://www.yuda89.com/upload/house/8183_685226.jpg",
+      "https://www.yuda89.com/upload/house/8183_467279.jpg",
+      "https://www.yuda89.com/upload/house/8183_450260.jpg"
+    ],
+    "features": [
+      "1.使用面積維權狀面積+增建使用面積",
+      "2.挑高鋼構廠 大腹地 好規劃",
+      "3.土地為特定目的事業用地",
+      "4.建物使照登記為C2回收廢棄物回收場"
+    ],
+    "code": "UA10714207",
+    "dealLabel": "買賣"
+  },
+  {
     "id": "8178",
     "deal": "售",
     "type": "農業用地",
@@ -11101,6 +11153,34 @@ window.LISTINGS = [
       "4. 雙面約200坪大腹地 好停車及上下貨便利"
     ],
     "code": "UA10614196",
+    "dealLabel": "買賣"
+  },
+  {
+    "id": "8075",
+    "deal": "售",
+    "type": "工業廠房",
+    "city": "桃園市",
+    "district": "楊梅區",
+    "title": "楊梅大面積2612廠房",
+    "building": 10395.0,
+    "land": 2612.0,
+    "priceText": "12 億",
+    "priceWan": 120000.0,
+    "thumb": "https://www.yuda89.com/image.php?file=upload/house/8075_467598.jpg&w=500&h=375",
+    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=8075&m=0928477808&obj_type=1",
+    "photos": [
+      "https://www.yuda89.com/upload/house/8075_467598.jpg",
+      "https://www.yuda89.com/upload/house/8075_934651.jpg",
+      "https://www.yuda89.com/upload/house/8075_985566.jpg"
+    ],
+    "features": [
+      "1.稀有大面積 單層千坪",
+      "2.挑高使用好規劃",
+      "3.近國道交流道出口",
+      "4.電力配備完善",
+      "5.大腹地 好停車"
+    ],
+    "code": "UA10614194",
     "dealLabel": "買賣"
   },
   {
@@ -12086,6 +12166,42 @@ window.LISTINGS = [
     "dealLabel": "買賣"
   },
   {
+    "id": "7006",
+    "deal": "售",
+    "type": "工業廠房",
+    "city": "新北市",
+    "district": "三重區",
+    "title": "挑高鋼構437大面寬廠房",
+    "building": 263.0,
+    "land": 437.0,
+    "priceText": "4.29 億",
+    "priceWan": 42900.0,
+    "thumb": "https://www.yuda89.com/image.php?file=upload/house/7006_851180.png&w=500&h=375",
+    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=7006&m=0928477808&obj_type=1",
+    "photos": [
+      "https://www.yuda89.com/upload/house/7006_851180.png",
+      "https://www.yuda89.com/upload/house/7006_608693.jpg",
+      "https://www.yuda89.com/upload/house/7006_104914.jpg"
+    ],
+    "features": [
+      "挑高鋼構437大面寬廠房",
+      "★案件編號：UA11213303",
+      "★銷售總價：42900萬",
+      "★土地面積：438坪",
+      "★建物面積：415坪",
+      "★交通系統：國道一號",
+      "★案件說明：",
+      "1.近三重五股交流道 交通便利",
+      "2.廠況佳 即可進駐",
+      "3.稀有挑高鋼構廠",
+      "4.廠房林立 聚落效應",
+      "【照片為道路及其他廠房】",
+      "【面積為謄本加增建面積】"
+    ],
+    "code": "UA11213303",
+    "dealLabel": "買賣"
+  },
+  {
     "id": "6983",
     "deal": "售",
     "type": "工業廠房",
@@ -12571,31 +12687,29 @@ window.LISTINGS = [
     "dealLabel": "買賣"
   },
   {
-    "id": "6354",
+    "id": "6322",
     "deal": "售",
-    "type": "住宅",
+    "type": "工業用地",
     "city": "桃園市",
-    "district": "大園區",
-    "title": "大園市區超便宜透天",
-    "building": 38.0,
-    "land": 23.0,
-    "priceText": "1300 萬",
-    "priceWan": 1300.0,
-    "thumb": "https://www.yuda89.com/image.php?file=upload/house/6354_327624.jpg&w=500&h=375",
-    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=6354&m=0928477808&obj_type=1",
+    "district": "龍潭區",
+    "title": "高原交流道940工業地",
+    "building": null,
+    "land": 939.0,
+    "priceText": "2.35 億",
+    "priceWan": 23500.0,
+    "thumb": "https://www.yuda89.com/image.php?file=upload/house/6322_818572.png&w=500&h=375",
+    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=6322&m=0928477808&obj_type=1",
     "photos": [
-      "https://www.yuda89.com/upload/house/6354_327624.jpg",
-      "https://www.yuda89.com/upload/house/6354_303126.jpg",
-      "https://www.yuda89.com/upload/house/6354_804302.jpg"
+      "https://www.yuda89.com/upload/house/6322_818572.png",
+      "https://www.yuda89.com/upload/house/6322_628066.jpg"
     ],
     "features": [
-      "1. 大園市區自住 投資 最佳選擇",
-      "2. 主要用途為店舖住宅 勝過一般住宅的價值",
-      "3. 20尺大面寬 可停雙車位或庭院花園",
-      "4. 生活機能一級棒 河濱步道就在我家旁",
-      "5. 只有這一間 卡緊喀電話來買"
+      "1.緊鄰主要幹道 區位優勢 物流便捷",
+      "2.區域發展成熟 產業聚落密集",
+      "3.地形比例1:3大面寬 建置空間好規劃",
+      "4.臨路寬敞 可滿足各種行業需求"
     ],
-    "code": "UD30513008",
+    "code": "UA10613160",
     "dealLabel": "買賣"
   },
   {
@@ -13095,6 +13209,32 @@ window.LISTINGS = [
     "dealLabel": "買賣"
   },
   {
+    "id": "5669",
+    "deal": "售",
+    "type": "工業用地",
+    "city": "新北市",
+    "district": "林口區",
+    "title": "林口工二旁524工業地",
+    "building": null,
+    "land": 524.0,
+    "priceText": "2.36 億",
+    "priceWan": 23600.0,
+    "thumb": "https://www.yuda89.com/image.php?file=upload/house/5669_822156.jpg&w=500&h=375",
+    "source": "https://www.yuda89.com/house-detail_p.php?obj_num=5669&m=0928477808&obj_type=1",
+    "photos": [
+      "https://www.yuda89.com/upload/house/5669_822156.jpg",
+      "https://www.yuda89.com/upload/house/5669_305321.jpg"
+    ],
+    "features": [
+      "1. 位於五股 泰山 林口 八里的中間點 新北買方最愛",
+      "2. 近台65 台64 林口交流道 五股交流道 交通便利",
+      "3. 十分鐘上林口交流道",
+      "4. 屬於工二工業區未開發北面計劃"
+    ],
+    "code": "UA11212277",
+    "dealLabel": "買賣"
+  },
+  {
     "id": "5512",
     "deal": "售",
     "type": "工業用地",
@@ -13181,7 +13321,7 @@ window.LISTINGS = [
       "3.廠區配有大空地 方便停車卸貨",
       "4.臨路寬敞 大車進出沒問題"
     ],
-    "code": "UA31012198",
+    "code": "UA11012198",
     "dealLabel": "買賣"
   },
   {
@@ -19173,6 +19313,31 @@ window.LISTINGS = [
     "dealLabel": "出租"
   },
   {
+    "id": "9532",
+    "deal": "租",
+    "type": "工業廠房",
+    "city": "桃園市",
+    "district": "觀音區",
+    "title": "觀音400大面寬挑高廠",
+    "building": 400.0,
+    "land": null,
+    "priceText": "35 萬",
+    "priceWan": 35.0,
+    "thumb": "https://www.yuda89.com/image.php?file=upload/house/9532_408624.jpg&w=500&h=375",
+    "source": "https://www.yuda89.com/rent-detail_p.php?obj_num=9532&m=0928477808&obj_type=2",
+    "photos": [
+      "https://www.yuda89.com/upload/house/9532_408624.jpg",
+      "https://www.yuda89.com/upload/house/9532_369323.jpg"
+    ],
+    "features": [
+      "1.雙面寬 挑高鋼構廠",
+      "2.廠況佳 可直接進駐",
+      "3.臨路大 進出便利"
+    ],
+    "code": "UB11214586",
+    "dealLabel": "出租"
+  },
+  {
     "id": "9525",
     "deal": "租",
     "type": "工業廠房",
@@ -19758,6 +19923,35 @@ window.LISTINGS = [
       "5. 臨台61快速道路 台15線 交通方便利"
     ],
     "code": "UB11014405",
+    "dealLabel": "出租"
+  },
+  {
+    "id": "8903",
+    "deal": "租",
+    "type": "倉庫廠房",
+    "city": "桃園市",
+    "district": "平鎮區",
+    "title": "台66旁300倉庫廠房出租",
+    "building": 300.0,
+    "land": 359.0,
+    "priceText": "10 萬",
+    "priceWan": 10.0,
+    "thumb": "https://www.yuda89.com/image.php?file=upload/house/8903_587196.jpg&w=500&h=375",
+    "source": "https://www.yuda89.com/rent-detail_p.php?obj_num=8903&m=0928477808&obj_type=2",
+    "photos": [
+      "https://www.yuda89.com/upload/house/8903_587196.jpg",
+      "https://www.yuda89.com/upload/house/8903_727721.jpg",
+      "https://www.yuda89.com/upload/house/8903_559569.jpg",
+      "https://www.yuda89.com/upload/house/8903_625684.jpg",
+      "https://www.yuda89.com/upload/house/8903_717653.jpg"
+    ],
+    "features": [
+      "1. 每坪只要300元 超便宜",
+      "2.近台66交通超方便",
+      "3. 挑高75米大車可直接駛入",
+      "4. 會另外開一個門獨立出入約8米"
+    ],
+    "code": "UB41014398",
     "dealLabel": "出租"
   },
   {
